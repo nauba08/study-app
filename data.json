@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T18:32:05.790Z",
+ "generated": "2026-12-03T18:37:33.693Z",
  "classes": [
   {
    "id": "micro",
@@ -449,6 +449,17 @@
    "type": "Exam",
    "weight": null,
    "details": "Dec 11–22; individual dates TBA",
+   "done": false
+  },
+  {
+   "id": "a003de7019",
+   "title": "Calc Final Exam",
+   "cls": "calc",
+   "due": "2026-12-13",
+   "time": "Time TBA (3 hours)",
+   "type": "Exam",
+   "weight": 50,
+   "details": "Cumulative final, no calculator. Time and location TBA",
    "done": false
   },
   {
