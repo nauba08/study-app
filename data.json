@@ -1,5 +1,5 @@
 {
- "generated": "2026-10-14T18:35:55.255Z",
+ "generated": "2026-12-03T18:32:05.790Z",
  "classes": [
   {
    "id": "micro",
@@ -42,7 +42,7 @@
    "type": "Midterm",
    "weight": 25,
    "details": "Units 1–4",
-   "done": false
+   "done": true
   },
   {
    "id": "4ebcea2e08",
@@ -53,7 +53,7 @@
    "type": "Quiz",
    "weight": 2,
    "details": "Sections 1.3–1.5",
-   "done": false
+   "done": true
   },
   {
    "id": "a8516f4415",
@@ -64,7 +64,7 @@
    "type": "Lab",
    "weight": 5,
    "details": "Lab Thu Oct 8 (attend in person); worksheet due Fri",
-   "done": false
+   "done": true
   },
   {
    "id": "f88dffb2ef",
@@ -75,7 +75,7 @@
    "type": "Quiz",
    "weight": 1,
    "details": "",
-   "done": false
+   "done": true
   },
   {
    "id": "abb55320c7",
@@ -86,7 +86,7 @@
    "type": "Homework",
    "weight": 4,
    "details": "On Gradescope (+48 h grace)",
-   "done": false
+   "done": true
   },
   {
    "id": "adb8c892b0",
@@ -97,18 +97,7 @@
    "type": "Break",
    "weight": null,
    "details": "Oct 12–16, no classes",
-   "done": false
-  },
-  {
-   "id": "37b55dde4b",
-   "title": "Anthro Assignment 1 - Diversity, Racism and Health",
-   "cls": "anthro",
-   "due": "2026-10-20",
-   "time": "11:59 pm",
-   "type": "Assignment",
-   "weight": 15,
-   "details": "+72 h grace (no feedback)",
-   "done": false
+   "done": true
   },
   {
    "id": "4a0ab5587e",
@@ -119,6 +108,17 @@
    "type": "Quiz",
    "weight": 2,
    "details": "Sections 2.2–2.4, 3.1, 4.6",
+   "done": false
+  },
+  {
+   "id": "149d0fb41c",
+   "title": "Anthro Assignment 1 - Variation, Race and Racism",
+   "cls": "anthro",
+   "due": "2026-10-23",
+   "time": "11:59 pm",
+   "type": "Assignment",
+   "weight": 15,
+   "details": "Part 1: 400-word reflection (one of 2 questions); Part 2: 100 words (future-me email OR plan of action). 20 marks. Late accepted with no penalty until Mon Oct 26, 11:59 pm, but no feedback; nothing after that without academic consideration. Submit the Word template as .docx",
    "done": false
   },
   {
@@ -422,11 +422,11 @@
    "id": "63ff985772",
    "title": "Business Marketing Pitch",
    "cls": "business",
-   "due": "2026-12-09",
-   "time": "",
+   "due": "2026-12-04",
+   "time": "6:00 pm",
    "type": "Assignment",
    "weight": 15,
-   "details": "",
+   "details": "PowerPoint + video uploaded on OWL (Assignments tab). Accepted without penalty until Wed Dec 9, 6:00 pm; late after that is penalized, no extensions. Pitch case released on OWL Fri Nov 13.",
    "done": false
   },
   {
@@ -450,9 +450,40 @@
    "weight": null,
    "details": "Dec 11–22; individual dates TBA",
    "done": false
+  },
+  {
+   "id": "ffa8bc79a6",
+   "title": "Micro Final Exam",
+   "cls": "micro",
+   "due": "2026-12-14",
+   "time": "2:00–4:00 pm",
+   "type": "Exam",
+   "weight": 40,
+   "details": "Cumulative final. Location TBA",
+   "done": false
+  },
+  {
+   "id": "f77883ef18",
+   "title": "Anthro Final Exam",
+   "cls": "anthro",
+   "due": "2026-12-21",
+   "time": "2:00–5:00 pm",
+   "type": "Exam",
+   "weight": 35,
+   "details": "Cumulative final, weeks 2–12. Location TBA",
+   "done": false
   }
  ],
  "topics": [
+  {
+   "note": "Reading - Ch 9 Possibilities Preferences and Choices",
+   "cls": "micro",
+   "concepts": [
+    "Marginal Analysis",
+    "Opportunity Cost",
+    "Scarcity and Competition"
+   ]
+  },
   {
    "note": "Unit 1 - What Is Economics",
    "cls": "micro",
@@ -495,6 +526,14 @@
    ]
   },
   {
+   "note": "Unit 6 - Production Costs",
+   "cls": "micro",
+   "concepts": [
+    "Marginal Analysis",
+    "Opportunity Cost"
+   ]
+  },
+  {
    "note": "Week 1 - Functions and Trig Review",
    "cls": "calc",
    "concepts": []
@@ -517,6 +556,40 @@
    "concepts": []
   },
   {
+   "note": "Week 5 - Derivatives and Differentiation Rules",
+   "cls": "calc",
+   "concepts": [
+    "Marginal Analysis"
+   ]
+  },
+  {
+   "note": "Week 7 - Chain Rule and Implicit Differentiation",
+   "cls": "calc",
+   "concepts": []
+  },
+  {
+   "note": "Week 9-10 - Graph Shape, Optimization and L'Hopital",
+   "cls": "calc",
+   "concepts": [
+    "Marginal Analysis",
+    "Sensitivity and Elasticity"
+   ]
+  },
+  {
+   "note": "Lab 5 - Typology Background",
+   "cls": "anthro",
+   "concepts": [
+    "Scientific Method"
+   ]
+  },
+  {
+   "note": "Reading - AAPA Statement on Race and Racism",
+   "cls": "anthro",
+   "concepts": [
+    "Scientific Method"
+   ]
+  },
+  {
    "note": "Reading - Ch 2 We Are Primates",
    "cls": "anthro",
    "concepts": [
@@ -532,6 +605,31 @@
     "Culture",
     "Scarcity and Competition",
     "Scientific Method"
+   ]
+  },
+  {
+   "note": "Reading - Larsen Ch 5 Biology in the Present",
+   "cls": "anthro",
+   "concepts": [
+    "Culture",
+    "Scientific Method"
+   ]
+  },
+  {
+   "note": "Week 10 - Archaeological Interpretation",
+   "cls": "anthro",
+   "concepts": [
+    "Culture",
+    "Scientific Method"
+   ]
+  },
+  {
+   "note": "Week 12 - Inequality, Identity and Ideology",
+   "cls": "anthro",
+   "concepts": [
+    "Culture",
+    "Opportunity Cost",
+    "Scarcity and Competition"
    ]
   },
   {
@@ -561,6 +659,45 @@
    "concepts": [
     "Culture",
     "Scarcity and Competition",
+    "Scientific Method"
+   ]
+  },
+  {
+   "note": "Week 5 - Paleoanthropology",
+   "cls": "anthro",
+   "concepts": [
+    "Scarcity and Competition",
+    "Scientific Method"
+   ]
+  },
+  {
+   "note": "Week 6 - Human Variation and Adaptability",
+   "cls": "anthro",
+   "concepts": [
+    "Culture",
+    "Scientific Method"
+   ]
+  },
+  {
+   "note": "Week 7 - Bioarchaeology",
+   "cls": "anthro",
+   "concepts": [
+    "Opportunity Cost",
+    "Scientific Method"
+   ]
+  },
+  {
+   "note": "Week 8 - Archaeological Practice and Ethics",
+   "cls": "anthro",
+   "concepts": [
+    "Scientific Method"
+   ]
+  },
+  {
+   "note": "Week 9 - The Archaeological Record",
+   "cls": "anthro",
+   "concepts": [
+    "Culture",
     "Scientific Method"
    ]
   },
@@ -609,10 +746,50 @@
    ]
   },
   {
+   "note": "Class Discussion Playbook",
+   "cls": "business",
+   "concepts": [
+    "Sensitivity and Elasticity"
+   ]
+  },
+  {
    "note": "FAM Study Guide",
    "cls": "business",
    "concepts": [
     "Sensitivity and Elasticity"
+   ]
+  },
+  {
+   "note": "Marketing 01 - Marketing Management Framework",
+   "cls": "business",
+   "concepts": [
+    "Culture",
+    "Opportunity Cost",
+    "Scarcity and Competition"
+   ]
+  },
+  {
+   "note": "Marketing 02 - Marketing Math",
+   "cls": "business",
+   "concepts": [
+    "Fixed and Variable Costs",
+    "Marginal Analysis",
+    "Sensitivity and Elasticity"
+   ]
+  },
+  {
+   "note": "Marketing 03 - Product and Distribution Strategy",
+   "cls": "business",
+   "concepts": [
+    "Fixed and Variable Costs",
+    "Opportunity Cost"
+   ]
+  },
+  {
+   "note": "Marketing Case Analysis Guide",
+   "cls": "business",
+   "concepts": [
+    "Opportunity Cost"
    ]
   },
   {
@@ -643,6 +820,7 @@
  ],
  "concepts": [
   "Culture",
+  "Fixed and Variable Costs",
   "Marginal Analysis",
   "Opportunity Cost",
   "Scarcity and Competition",
@@ -650,6 +828,174 @@
   "Sensitivity and Elasticity"
  ],
  "cards": [
+  {
+   "id": "790411c6a9",
+   "cls": "micro",
+   "note": "Reading - Ch 9 Possibilities Preferences and Choices",
+   "kind": "term",
+   "front": "Budget line",
+   "back": "the edge between bundles you can and can't afford when you spend all your income."
+  },
+  {
+   "id": "d03858cf42",
+   "cls": "micro",
+   "note": "Reading - Ch 9 Possibilities Preferences and Choices",
+   "kind": "term",
+   "front": "Budget equation",
+   "back": "P_C·Q_C + P_M·Q_M = Y (spending = income)."
+  },
+  {
+   "id": "2ef0e7f9a0",
+   "cls": "micro",
+   "note": "Reading - Ch 9 Possibilities Preferences and Choices",
+   "kind": "term",
+   "front": "Divisible goods",
+   "back": "goods you can buy in any amount (or average out over time), so the budget line is a solid line, not just dots."
+  },
+  {
+   "id": "bc0f0958df",
+   "cls": "micro",
+   "note": "Reading - Ch 9 Possibilities Preferences and Choices",
+   "kind": "term",
+   "front": "Real income",
+   "back": "income measured in goods: Y ÷ P (the most of one good you could buy). It's where the budget line hits the axis."
+  },
+  {
+   "id": "66511a046e",
+   "cls": "micro",
+   "note": "Reading - Ch 9 Possibilities Preferences and Choices",
+   "kind": "term",
+   "front": "Relative price",
+   "back": "one good's price divided by another's (P_M ÷ P_C). It equals the size of the budget line's slope and the **opportunity cost** of the x-axis good."
+  },
+  {
+   "id": "01cddae889",
+   "cls": "micro",
+   "note": "Reading - Ch 9 Possibilities Preferences and Choices",
+   "kind": "term",
+   "front": "Preference map",
+   "back": "a set of indifference curves, like contour lines on a map."
+  },
+  {
+   "id": "db89116efa",
+   "cls": "micro",
+   "note": "Reading - Ch 9 Possibilities Preferences and Choices",
+   "kind": "term",
+   "front": "Indifference curve",
+   "back": "all bundles the person likes equally. Points above it are preferred; points below are worse."
+  },
+  {
+   "id": "e9518ec94f",
+   "cls": "micro",
+   "note": "Reading - Ch 9 Possibilities Preferences and Choices",
+   "kind": "term",
+   "front": "Marginal rate of substitution (MRS)",
+   "back": "how much of the y-good someone gives up for one more x-good and stays equally happy. It is the size of the indifference curve's slope."
+  },
+  {
+   "id": "d6980d07e8",
+   "cls": "micro",
+   "note": "Reading - Ch 9 Possibilities Preferences and Choices",
+   "kind": "term",
+   "front": "Diminishing MRS",
+   "back": "the more x you have, the less y you'll give up for another x. This is why curves bow toward the origin."
+  },
+  {
+   "id": "883b5f5071",
+   "cls": "micro",
+   "note": "Reading - Ch 9 Possibilities Preferences and Choices",
+   "kind": "term",
+   "front": "Best affordable point",
+   "back": "the bundle on the budget line that sits on the highest reachable indifference curve."
+  },
+  {
+   "id": "4138a34483",
+   "cls": "micro",
+   "note": "Reading - Ch 9 Possibilities Preferences and Choices",
+   "kind": "term",
+   "front": "Price effect",
+   "back": "how the amount bought changes when a price changes."
+  },
+  {
+   "id": "cec8f702b1",
+   "cls": "micro",
+   "note": "Reading - Ch 9 Possibilities Preferences and Choices",
+   "kind": "term",
+   "front": "Income effect",
+   "back": "how buying plans change when income changes (prices fixed)."
+  },
+  {
+   "id": "86247bae16",
+   "cls": "micro",
+   "note": "Reading - Ch 9 Possibilities Preferences and Choices",
+   "kind": "term",
+   "front": "Substitution effect",
+   "back": "the change in quantity from a price change when the person is kept (hypothetically) on the *same* indifference curve."
+  },
+  {
+   "id": "ca63a7ed52",
+   "cls": "micro",
+   "note": "Reading - Ch 9 Possibilities Preferences and Choices",
+   "kind": "question",
+   "front": "From memory, write the budget equation and rearrange it to solve for the y-axis good. What do the intercept and slope each mean?",
+   "back": ""
+  },
+  {
+   "id": "08383fb3f5",
+   "cls": "micro",
+   "note": "Reading - Ch 9 Possibilities Preferences and Choices",
+   "kind": "question",
+   "front": "Lisa's income doubles but both prices also double. What happens to her budget line, and why?",
+   "back": ""
+  },
+  {
+   "id": "38ca77707a",
+   "cls": "micro",
+   "note": "Reading - Ch 9 Possibilities Preferences and Choices",
+   "kind": "question",
+   "front": "Explain how the relative price of a movie is the same thing as its opportunity cost.",
+   "back": ""
+  },
+  {
+   "id": "f74efc19fb",
+   "cls": "micro",
+   "note": "Reading - Ch 9 Possibilities Preferences and Choices",
+   "kind": "question",
+   "front": "How do you read MRS off an indifference curve? Why does it get smaller as you move right?",
+   "back": ""
+  },
+  {
+   "id": "7edda83f52",
+   "cls": "micro",
+   "note": "Reading - Ch 9 Possibilities Preferences and Choices",
+   "kind": "question",
+   "front": "Sketch indifference curves for perfect substitutes and perfect complements and give your own example of each.",
+   "back": ""
+  },
+  {
+   "id": "3c2ef0c869",
+   "cls": "micro",
+   "note": "Reading - Ch 9 Possibilities Preferences and Choices",
+   "kind": "question",
+   "front": "Name the three features of the best affordable point.",
+   "back": ""
+  },
+  {
+   "id": "37b60fc60c",
+   "cls": "micro",
+   "note": "Reading - Ch 9 Possibilities Preferences and Choices",
+   "kind": "question",
+   "front": "Using a diagram, split the effect of a price fall into a substitution effect and an income effect. Which one always points the same way?",
+   "back": ""
+  },
+  {
+   "id": "898fa6cac4",
+   "cls": "micro",
+   "note": "Reading - Ch 9 Possibilities Preferences and Choices",
+   "kind": "question",
+   "front": "Why does a change in price move you *along* a demand curve, while a change in income *shifts* it?",
+   "back": ""
+  },
   {
    "id": "749b9084cd",
    "cls": "micro",
@@ -1115,6 +1461,214 @@
    "back": ""
   },
   {
+   "id": "3257059c42",
+   "cls": "micro",
+   "note": "Unit 6 - Production Costs",
+   "kind": "term",
+   "front": "Firm",
+   "back": "an organization that uses factors of production to make and sell goods and services."
+  },
+  {
+   "id": "758bebab6e",
+   "cls": "micro",
+   "note": "Unit 6 - Production Costs",
+   "kind": "term",
+   "front": "Accounting profit",
+   "back": "revenue minus the money actually paid out (wages, materials, rent, interest, accounting depreciation)."
+  },
+  {
+   "id": "916b6e5e92",
+   "cls": "micro",
+   "note": "Unit 6 - Production Costs",
+   "kind": "term",
+   "front": "Economic profit",
+   "back": "revenue minus *economic* cost = accounting cost **plus** the opportunity cost of resources the owners/firm already own, economic depreciation and forgone interest. (\"No free lunch.\")"
+  },
+  {
+   "id": "73fd2ad14e",
+   "cls": "micro",
+   "note": "Unit 6 - Production Costs",
+   "kind": "term",
+   "front": "Short run / long run",
+   "back": "short run = at least one factor is fixed; long run = all factors can be adjusted."
+  },
+  {
+   "id": "2a51387b62",
+   "cls": "micro",
+   "note": "Unit 6 - Production Costs",
+   "kind": "term",
+   "front": "Total product (TP)",
+   "back": "the most output you can get from a given amount of inputs."
+  },
+  {
+   "id": "b61d206a9e",
+   "cls": "micro",
+   "note": "Unit 6 - Production Costs",
+   "kind": "term",
+   "front": "Marginal product (MP)",
+   "back": "extra output from one more unit of an input (e.g. one more worker)."
+  },
+  {
+   "id": "7ddb66ff6a",
+   "cls": "micro",
+   "note": "Unit 6 - Production Costs",
+   "kind": "term",
+   "front": "Average product (AP)",
+   "back": "total product ÷ amount of the input."
+  },
+  {
+   "id": "e163016a4c",
+   "cls": "micro",
+   "note": "Unit 6 - Production Costs",
+   "kind": "term",
+   "front": "Law of diminishing returns",
+   "back": "as you add more of one factor (with others fixed), its marginal product eventually falls."
+  },
+  {
+   "id": "6ebd5f270e",
+   "cls": "micro",
+   "note": "Unit 6 - Production Costs",
+   "kind": "term",
+   "front": "TFC / TVC / TC",
+   "back": "total fixed cost (doesn't change with output), total variable cost (does), and TC = TFC + TVC."
+  },
+  {
+   "id": "937603dee8",
+   "cls": "micro",
+   "note": "Unit 6 - Production Costs",
+   "kind": "term",
+   "front": "Marginal cost (MC)",
+   "back": "the extra total cost of producing one more unit = ΔTC ÷ ΔQ. The most important cost because it drives supply and pricing."
+  },
+  {
+   "id": "a250921dec",
+   "cls": "micro",
+   "note": "Unit 6 - Production Costs",
+   "kind": "term",
+   "front": "AFC, AVC, ATC",
+   "back": "each total divided by Q. ATC = AFC + AVC."
+  },
+  {
+   "id": "2a37f03f92",
+   "cls": "micro",
+   "note": "Unit 6 - Production Costs",
+   "kind": "term",
+   "front": "Long-run average cost (LAC)",
+   "back": "the lowest average cost possible at each output when all factors can be changed. It \"wraps around\" (envelopes) the short-run ATC curves."
+  },
+  {
+   "id": "99eac8e072",
+   "cls": "micro",
+   "note": "Unit 6 - Production Costs",
+   "kind": "term",
+   "front": "Economies / diseconomies / constant returns to scale",
+   "back": "growing makes LAC fall / rise / stay the same."
+  },
+  {
+   "id": "0d10850ee4",
+   "cls": "micro",
+   "note": "Unit 6 - Production Costs",
+   "kind": "term",
+   "front": "Minimum efficient scale",
+   "back": "the smallest output where LAC is at its lowest."
+  },
+  {
+   "id": "2fbfdc42d3",
+   "cls": "micro",
+   "note": "Unit 6 - Production Costs",
+   "kind": "term",
+   "front": "Normal profit",
+   "back": "*(textbook)*: what the owner's entrepreneurship could earn elsewhere. It counts as a **cost**, so earning zero economic profit still means earning normal profit."
+  },
+  {
+   "id": "959bec4171",
+   "cls": "micro",
+   "note": "Unit 6 - Production Costs",
+   "kind": "term",
+   "front": "Implicit rental rate",
+   "back": "*(textbook)*: the opportunity cost of using capital the firm already owns instead of renting it out (economic depreciation + forgone interest)."
+  },
+  {
+   "id": "add53260ef",
+   "cls": "micro",
+   "note": "Unit 6 - Production Costs",
+   "kind": "term",
+   "front": "Economic depreciation",
+   "back": "*(textbook)*: the drop in the market value of the firm's capital over a period."
+  },
+  {
+   "id": "69b684dc43",
+   "cls": "micro",
+   "note": "Unit 6 - Production Costs",
+   "kind": "term",
+   "front": "Sunk cost",
+   "back": "*(textbook)*: a past cost that can't be recovered, so it shouldn't affect today's decisions."
+  },
+  {
+   "id": "0dba35a7d7",
+   "cls": "micro",
+   "note": "Unit 6 - Production Costs",
+   "kind": "question",
+   "front": "What's the difference between accounting profit and economic profit? Give one cost that only economic profit counts.",
+   "back": ""
+  },
+  {
+   "id": "738d6e4a05",
+   "cls": "micro",
+   "note": "Unit 6 - Production Costs",
+   "kind": "question",
+   "front": "What makes something \"short run\" vs \"long run\" in economics?",
+   "back": ""
+  },
+  {
+   "id": "b769275d71",
+   "cls": "micro",
+   "note": "Unit 6 - Production Costs",
+   "kind": "question",
+   "front": "State the law of diminishing returns. Why does it make the MC curve slope upward eventually?",
+   "back": ""
+  },
+  {
+   "id": "128ebc345e",
+   "cls": "micro",
+   "note": "Unit 6 - Production Costs",
+   "kind": "question",
+   "front": "Why is average product at its maximum exactly where MP = AP?",
+   "back": ""
+  },
+  {
+   "id": "8b6fae2d3e",
+   "cls": "micro",
+   "note": "Unit 6 - Production Costs",
+   "kind": "question",
+   "front": "Write the formulas for TC, MC, AFC, AVC and ATC.",
+   "back": ""
+  },
+  {
+   "id": "4e6449ab7a",
+   "cls": "micro",
+   "note": "Unit 6 - Production Costs",
+   "kind": "question",
+   "front": "Why does AFC always fall, while AVC and ATC are U-shaped?",
+   "back": ""
+  },
+  {
+   "id": "04a16b37a9",
+   "cls": "micro",
+   "note": "Unit 6 - Production Costs",
+   "kind": "question",
+   "front": "What does the long-run average cost curve show, and what is the minimum efficient scale?",
+   "back": ""
+  },
+  {
+   "id": "0f2385303d",
+   "cls": "micro",
+   "note": "Unit 6 - Production Costs",
+   "kind": "question",
+   "front": "What is normal profit, and why is it counted as a cost? Why should sunk costs be ignored?",
+   "back": ""
+  },
+  {
    "id": "90a026891e",
    "cls": "calc",
    "note": "Week 1 - Functions and Trig Review",
@@ -1520,6 +2074,622 @@
    "note": "Week 4 - IVT and Limits at Infinity",
    "kind": "question",
    "front": "What happens to (eˣ + 1)/(eˣ − 2) as x → −∞, versus x → +∞?",
+   "back": ""
+  },
+  {
+   "id": "43ad9d7c31",
+   "cls": "calc",
+   "note": "Week 5 - Derivatives and Differentiation Rules",
+   "kind": "term",
+   "front": "Derivative at a point, f′(a)",
+   "back": "lim(h→0) [f(a + h) − f(a)] / h, or the same thing written as lim(x→a) [f(x) − f(a)] / (x − a)."
+  },
+  {
+   "id": "2469ee61cd",
+   "cls": "calc",
+   "note": "Week 5 - Derivatives and Differentiation Rules",
+   "kind": "term",
+   "front": "Differentiable at a",
+   "back": "f′(a) is a finite number. If the limit is infinite or doesn't exist, f is not differentiable there."
+  },
+  {
+   "id": "5b08f5b695",
+   "cls": "calc",
+   "note": "Week 5 - Derivatives and Differentiation Rules",
+   "kind": "term",
+   "front": "Tangent line at x = a",
+   "back": "the line through (a, f(a)) with slope f′(a): y = f′(a)(x − a) + f(a)."
+  },
+  {
+   "id": "936e43c8b9",
+   "cls": "calc",
+   "note": "Week 5 - Derivatives and Differentiation Rules",
+   "kind": "term",
+   "front": "Derivative function f′(x)",
+   "back": "the same limit with a allowed to vary, so you get a new function."
+  },
+  {
+   "id": "c2f51fc579",
+   "cls": "calc",
+   "note": "Week 5 - Derivatives and Differentiation Rules",
+   "kind": "term",
+   "front": "Rate of change",
+   "back": "what f′ means in real life. For position s(t), s′(t) is velocity."
+  },
+  {
+   "id": "cd50cf68e2",
+   "cls": "calc",
+   "note": "Week 5 - Derivatives and Differentiation Rules",
+   "kind": "term",
+   "front": "Higher derivatives",
+   "back": "f″ = derivative of f′, and so on. f⁽ⁿ⁾ means the n-th derivative."
+  },
+  {
+   "id": "e301549eb5",
+   "cls": "calc",
+   "note": "Week 5 - Derivatives and Differentiation Rules",
+   "kind": "term",
+   "front": "Leibniz notation",
+   "back": "dy/dx, d/dx(…). Another way of writing the same derivative."
+  },
+  {
+   "id": "a2269d7149",
+   "cls": "calc",
+   "note": "Week 5 - Derivatives and Differentiation Rules",
+   "kind": "question",
+   "front": "Write the limit definition of f′(a) both ways from memory.",
+   "back": ""
+  },
+  {
+   "id": "f7c2e84931",
+   "cls": "calc",
+   "note": "Week 5 - Derivatives and Differentiation Rules",
+   "kind": "question",
+   "front": "Why must a function be continuous at a to be differentiable there? Give a function that is continuous but not differentiable at 0.",
+   "back": ""
+  },
+  {
+   "id": "661a80a3ac",
+   "cls": "calc",
+   "note": "Week 5 - Derivatives and Differentiation Rules",
+   "kind": "question",
+   "front": "When do you have to use the limit definition instead of the rules?",
+   "back": ""
+  },
+  {
+   "id": "1406d5903d",
+   "cls": "calc",
+   "note": "Week 5 - Derivatives and Differentiation Rules",
+   "kind": "question",
+   "front": "What two equations do you set up to make a piecewise function differentiable at its joint?",
+   "back": ""
+  },
+  {
+   "id": "aafda8f22a",
+   "cls": "calc",
+   "note": "Week 5 - Derivatives and Differentiation Rules",
+   "kind": "question",
+   "front": "State the product and quotient rules. Which one has a minus sign, and where?",
+   "back": ""
+  },
+  {
+   "id": "c14edd3644",
+   "cls": "calc",
+   "note": "Week 5 - Derivatives and Differentiation Rules",
+   "kind": "question",
+   "front": "What is d/dx(sec x)? What is d/dx(e)?",
+   "back": ""
+  },
+  {
+   "id": "a023184fd3",
+   "cls": "calc",
+   "note": "Week 5 - Derivatives and Differentiation Rules",
+   "kind": "question",
+   "front": "Without calculating, what is the 7th derivative of x⁶ + 3x²?",
+   "back": ""
+  },
+  {
+   "id": "dde1d0b024",
+   "cls": "calc",
+   "note": "Week 5 - Derivatives and Differentiation Rules",
+   "kind": "question",
+   "front": "You know f′(3) from a graph and f(3) = 4. How do you get the tangent line's y-intercept?",
+   "back": ""
+  },
+  {
+   "id": "e9d5387084",
+   "cls": "calc",
+   "note": "Week 7 - Chain Rule and Implicit Differentiation",
+   "kind": "term",
+   "front": "Composite function",
+   "back": "a function inside a function, f(g(x)). The inside is g, the outside is f."
+  },
+  {
+   "id": "c9941b0aac",
+   "cls": "calc",
+   "note": "Week 7 - Chain Rule and Implicit Differentiation",
+   "kind": "term",
+   "front": "Chain rule",
+   "back": "d/dx f(g(x)) = f′(g(x)) · g′(x). \"Derivative of the outside (inside left alone) times derivative of the inside.\""
+  },
+  {
+   "id": "92b7127a2e",
+   "cls": "calc",
+   "note": "Week 7 - Chain Rule and Implicit Differentiation",
+   "kind": "term",
+   "front": "Implicit function",
+   "back": "y is tied to x by an equation, not by \"y = …\". Near a point, the curve may pass the vertical line test even if the whole curve doesn't."
+  },
+  {
+   "id": "ee4fffd053",
+   "cls": "calc",
+   "note": "Week 7 - Chain Rule and Implicit Differentiation",
+   "kind": "term",
+   "front": "Implicit differentiation",
+   "back": "differentiate both sides with respect to x, treating y as a function of x, then solve for dy/dx."
+  },
+  {
+   "id": "9075b1e0b9",
+   "cls": "calc",
+   "note": "Week 7 - Chain Rule and Implicit Differentiation",
+   "kind": "term",
+   "front": "Inverse Function Theorem",
+   "back": "(f⁻¹)′(x) = 1 / f′(f⁻¹(x))."
+  },
+  {
+   "id": "2ff665ccb9",
+   "cls": "calc",
+   "note": "Week 7 - Chain Rule and Implicit Differentiation",
+   "kind": "term",
+   "front": "Horizontal / vertical tangent",
+   "back": "slope 0 (top of dy/dx = 0) / slope undefined (bottom of dy/dx = 0, top ≠ 0)."
+  },
+  {
+   "id": "df8944c263",
+   "cls": "calc",
+   "note": "Week 7 - Chain Rule and Implicit Differentiation",
+   "kind": "question",
+   "front": "State the chain rule in words. What do you multiply by at the end?",
+   "back": ""
+  },
+  {
+   "id": "b9b4edf6e2",
+   "cls": "calc",
+   "note": "Week 7 - Chain Rule and Implicit Differentiation",
+   "kind": "question",
+   "front": "Why is the derivative of tan(sin⁻¹(ln 2)) equal to 0?",
+   "back": ""
+  },
+  {
+   "id": "a62e8a149e",
+   "cls": "calc",
+   "note": "Week 7 - Chain Rule and Implicit Differentiation",
+   "kind": "question",
+   "front": "When you implicitly differentiate y³, what do you get, and why?",
+   "back": ""
+  },
+  {
+   "id": "dff3b5f6d8",
+   "cls": "calc",
+   "note": "Week 7 - Chain Rule and Implicit Differentiation",
+   "kind": "question",
+   "front": "How do you differentiate xy implicitly?",
+   "back": ""
+  },
+  {
+   "id": "fd940c5117",
+   "cls": "calc",
+   "note": "Week 7 - Chain Rule and Implicit Differentiation",
+   "kind": "question",
+   "front": "How do you find the points where a curve has a horizontal tangent? A vertical one?",
+   "back": ""
+  },
+  {
+   "id": "29bddf827b",
+   "cls": "calc",
+   "note": "Week 7 - Chain Rule and Implicit Differentiation",
+   "kind": "question",
+   "front": "Give both methods for finding (f⁻¹)′(a). What's the classic mistake?",
+   "back": ""
+  },
+  {
+   "id": "53e7fc4c36",
+   "cls": "calc",
+   "note": "Week 7 - Chain Rule and Implicit Differentiation",
+   "kind": "question",
+   "front": "What does \"tangent parallel to y + 2x = 3\" tell you about the slope?",
+   "back": ""
+  },
+  {
+   "id": "edbe986c7d",
+   "cls": "calc",
+   "note": "Week 7 - Chain Rule and Implicit Differentiation",
+   "kind": "question",
+   "front": "Which two topics in Chapter 3 are NOT on the midterm?",
+   "back": ""
+  },
+  {
+   "id": "e06ae80721",
+   "cls": "calc",
+   "note": "Week 9-10 - Graph Shape, Optimization and L'Hopital",
+   "kind": "term",
+   "front": "Increasing / decreasing",
+   "back": "f′(x) > 0 means f goes up; f′(x) < 0 means f goes down."
+  },
+  {
+   "id": "bf4b053c29",
+   "cls": "calc",
+   "note": "Week 9-10 - Graph Shape, Optimization and L'Hopital",
+   "kind": "term",
+   "front": "Critical point",
+   "back": "an x in the domain where f′(x) = 0 or f′(x) doesn't exist."
+  },
+  {
+   "id": "ea08b8e487",
+   "cls": "calc",
+   "note": "Week 9-10 - Graph Shape, Optimization and L'Hopital",
+   "kind": "term",
+   "front": "First derivative test",
+   "back": "f′ changes + to − at a critical point means a local max; − to + means a local min; no sign change means neither."
+  },
+  {
+   "id": "88260c93b0",
+   "cls": "calc",
+   "note": "Week 9-10 - Graph Shape, Optimization and L'Hopital",
+   "kind": "term",
+   "front": "Concave up / concave down",
+   "back": "f″(x) > 0 means the graph bends up like a cup (∪); f″(x) < 0 means it bends down like a cap (∩)."
+  },
+  {
+   "id": "1fb62e88c3",
+   "cls": "calc",
+   "note": "Week 9-10 - Graph Shape, Optimization and L'Hopital",
+   "kind": "term",
+   "front": "Inflection point",
+   "back": "a point on the graph where the concavity changes (f″ changes sign)."
+  },
+  {
+   "id": "a533582e78",
+   "cls": "calc",
+   "note": "Week 9-10 - Graph Shape, Optimization and L'Hopital",
+   "kind": "term",
+   "front": "Second derivative test",
+   "back": "at a critical point with f′(c) = 0: f″(c) > 0 means local min, f″(c) < 0 means local max, f″(c) = 0 means the test fails (use the first derivative test)."
+  },
+  {
+   "id": "721f9233c4",
+   "cls": "calc",
+   "note": "Week 9-10 - Graph Shape, Optimization and L'Hopital",
+   "kind": "term",
+   "front": "Optimization",
+   "back": "finding the max or min value of a quantity, given a constraint."
+  },
+  {
+   "id": "d31f558c32",
+   "cls": "calc",
+   "note": "Week 9-10 - Graph Shape, Optimization and L'Hopital",
+   "kind": "term",
+   "front": "Objective function",
+   "back": "the formula for the thing you want to make biggest or smallest."
+  },
+  {
+   "id": "6e177727ca",
+   "cls": "calc",
+   "note": "Week 9-10 - Graph Shape, Optimization and L'Hopital",
+   "kind": "term",
+   "front": "Constraint",
+   "back": "the extra equation that ties the variables together (fixed fence length, fixed volume…)."
+  },
+  {
+   "id": "796d047db4",
+   "cls": "calc",
+   "note": "Week 9-10 - Graph Shape, Optimization and L'Hopital",
+   "kind": "term",
+   "front": "Indeterminate form",
+   "back": "a limit that looks like 0/0, ∞/∞, 0·∞, ∞ − ∞, 1^∞, 0⁰ or ∞⁰. The answer isn't obvious from the form."
+  },
+  {
+   "id": "995376b3e8",
+   "cls": "calc",
+   "note": "Week 9-10 - Graph Shape, Optimization and L'Hopital",
+   "kind": "term",
+   "front": "L'Hôpital's rule",
+   "back": "if lim f/g is 0/0 or ±∞/±∞, then lim f(x)/g(x) = lim f′(x)/g′(x) (if the right side exists)."
+  },
+  {
+   "id": "8a5f1562a9",
+   "cls": "calc",
+   "note": "Week 9-10 - Graph Shape, Optimization and L'Hopital",
+   "kind": "question",
+   "front": "What two conditions make x = c a critical point?",
+   "back": ""
+  },
+  {
+   "id": "59425ec19f",
+   "cls": "calc",
+   "note": "Week 9-10 - Graph Shape, Optimization and L'Hopital",
+   "kind": "question",
+   "front": "f′ changes from − to + at c. What is at c?",
+   "back": ""
+  },
+  {
+   "id": "bd377b1a05",
+   "cls": "calc",
+   "note": "Week 9-10 - Graph Shape, Optimization and L'Hopital",
+   "kind": "question",
+   "front": "Why is f″(c) = 0 not enough to call c an inflection point? Give an example.",
+   "back": ""
+  },
+  {
+   "id": "730683d3f6",
+   "cls": "calc",
+   "note": "Week 9-10 - Graph Shape, Optimization and L'Hopital",
+   "kind": "question",
+   "front": "When does the second derivative test fail, and what do you do then?",
+   "back": ""
+  },
+  {
+   "id": "062c7ff036",
+   "cls": "calc",
+   "note": "Week 9-10 - Graph Shape, Optimization and L'Hopital",
+   "kind": "question",
+   "front": "What are the steps to solve an optimization problem? Why must you check the endpoints on a closed interval?",
+   "back": ""
+  },
+  {
+   "id": "cc151948a8",
+   "cls": "calc",
+   "note": "Week 9-10 - Graph Shape, Optimization and L'Hopital",
+   "kind": "question",
+   "front": "Why can you minimize distance² instead of distance?",
+   "back": ""
+  },
+  {
+   "id": "72fc12ff98",
+   "cls": "calc",
+   "note": "Week 9-10 - Graph Shape, Optimization and L'Hopital",
+   "kind": "question",
+   "front": "When are you allowed to use L'Hôpital's rule? What do you differentiate?",
+   "back": ""
+  },
+  {
+   "id": "671b6863da",
+   "cls": "calc",
+   "note": "Week 9-10 - Graph Shape, Optimization and L'Hopital",
+   "kind": "question",
+   "front": "How do you handle a 0 · ∞ limit? A 1^∞ limit?",
+   "back": ""
+  },
+  {
+   "id": "f3813e2faf",
+   "cls": "calc",
+   "note": "Week 9-10 - Graph Shape, Optimization and L'Hopital",
+   "kind": "question",
+   "front": "Put ln x, x³ and eˣ in order of how fast they grow as x → ∞.",
+   "back": ""
+  },
+  {
+   "id": "8d7ad6f913",
+   "cls": "anthro",
+   "note": "Lab 5 - Typology Background",
+   "kind": "term",
+   "front": "Typology",
+   "back": "a system for grouping artifacts by shared attributes."
+  },
+  {
+   "id": "e917f06e4d",
+   "cls": "anthro",
+   "note": "Lab 5 - Typology Background",
+   "kind": "term",
+   "front": "Attribute",
+   "back": "a feature you can observe (material, shape, size, decoration)."
+  },
+  {
+   "id": "3c5857f00d",
+   "cls": "anthro",
+   "note": "Lab 5 - Typology Background",
+   "kind": "term",
+   "front": "Lumping vs. splitting",
+   "back": "grouping broadly vs. dividing into many fine groups."
+  },
+  {
+   "id": "b3d72c0585",
+   "cls": "anthro",
+   "note": "Lab 5 - Typology Background",
+   "kind": "term",
+   "front": "Lithics",
+   "back": "stone tools. **Flintknapping** is *reductive*: you can only take material away."
+  },
+  {
+   "id": "9d52609c4a",
+   "cls": "anthro",
+   "note": "Lab 5 - Typology Background",
+   "kind": "term",
+   "front": "Core",
+   "back": "the stone that flakes are struck from. **Flake:** the piece removed. **Blade:** a flake at least twice as long as it is wide."
+  },
+  {
+   "id": "9a43dc1aa0",
+   "cls": "anthro",
+   "note": "Lab 5 - Typology Background",
+   "kind": "term",
+   "front": "Striking platform",
+   "back": "where the core was hit. **Bulb of percussion:** the bump on the flake's inner (ventral) face just below the platform."
+  },
+  {
+   "id": "6514f68e12",
+   "cls": "anthro",
+   "note": "Lab 5 - Typology Background",
+   "kind": "term",
+   "front": "Dorsal / ventral",
+   "back": "the outer face (shows earlier flake scars) / the inner face (smooth, with the bulb)."
+  },
+  {
+   "id": "84c7317498",
+   "cls": "anthro",
+   "note": "Lab 5 - Typology Background",
+   "kind": "term",
+   "front": "Proximal / distal",
+   "back": "the end that was struck / the far end."
+  },
+  {
+   "id": "abbdb8f97d",
+   "cls": "anthro",
+   "note": "Lab 5 - Typology Background",
+   "kind": "term",
+   "front": "Sherd",
+   "back": "a broken piece of pottery (rim, base or body)."
+  },
+  {
+   "id": "de6f424723",
+   "cls": "anthro",
+   "note": "Lab 5 - Typology Background",
+   "kind": "term",
+   "front": "Temper",
+   "back": "material mixed into clay (shell, sand, grit, crushed pottery) to stop cracking during firing."
+  },
+  {
+   "id": "4a1abc4d3d",
+   "cls": "anthro",
+   "note": "Lab 5 - Typology Background",
+   "kind": "term",
+   "front": "Zooarchaeology",
+   "back": "studying animal bones from sites to learn about diet, environment and society."
+  },
+  {
+   "id": "e057ebd871",
+   "cls": "anthro",
+   "note": "Lab 5 - Typology Background",
+   "kind": "question",
+   "front": "What is a typology, and why do we say types are \"imposed by archaeologists\"?",
+   "back": ""
+  },
+  {
+   "id": "ee93ff1f27",
+   "cls": "anthro",
+   "note": "Lab 5 - Typology Background",
+   "kind": "question",
+   "front": "What's the risk of too much lumping? Of too much splitting?",
+   "back": ""
+  },
+  {
+   "id": "fb750386f6",
+   "cls": "anthro",
+   "note": "Lab 5 - Typology Background",
+   "kind": "question",
+   "front": "Label the parts of a flake: platform, bulb of percussion, dorsal, ventral, proximal, distal.",
+   "back": ""
+  },
+  {
+   "id": "cb3c7722a0",
+   "cls": "anthro",
+   "note": "Lab 5 - Typology Background",
+   "kind": "question",
+   "front": "What is temper and why is it added to clay?",
+   "back": ""
+  },
+  {
+   "id": "70fec3aa19",
+   "cls": "anthro",
+   "note": "Lab 5 - Typology Background",
+   "kind": "question",
+   "front": "What can zooarchaeology tell us about a past community?",
+   "back": ""
+  },
+  {
+   "id": "3b2bc3baae",
+   "cls": "anthro",
+   "note": "Reading - AAPA Statement on Race and Racism",
+   "kind": "term",
+   "front": "Race (social reality)",
+   "back": "a way societies sort people that is real in its *effects* (laws, housing, treatment) even though it isn't a biological category."
+  },
+  {
+   "id": "a2da3a842b",
+   "cls": "anthro",
+   "note": "Reading - AAPA Statement on Race and Racism",
+   "kind": "term",
+   "front": "Racism",
+   "back": "prejudice against someone because of their race, tied to a belief that some races are superior, and **backed up by institutions and history**."
+  },
+  {
+   "id": "e970b28c09",
+   "cls": "anthro",
+   "note": "Reading - AAPA Statement on Race and Racism",
+   "kind": "term",
+   "front": "Structural racism",
+   "back": "racism built into systems (health care, schools, jobs, housing), not just individual attitudes."
+  },
+  {
+   "id": "99d05eb9c7",
+   "cls": "anthro",
+   "note": "Reading - AAPA Statement on Race and Racism",
+   "kind": "term",
+   "front": "Clinal variation",
+   "back": "traits change gradually over geography, ignoring racial borders."
+  },
+  {
+   "id": "7247ef1032",
+   "cls": "anthro",
+   "note": "Reading - AAPA Statement on Race and Racism",
+   "kind": "term",
+   "front": "Phenotype",
+   "back": "observable traits (skin colour, hair, face shape), as opposed to genes."
+  },
+  {
+   "id": "2274b4ab7f",
+   "cls": "anthro",
+   "note": "Reading - AAPA Statement on Race and Racism",
+   "kind": "term",
+   "front": "\"We are all hybrids\"",
+   "back": "Homo sapiens came from many mixing lineages, so no group was ever \"pure.\""
+  },
+  {
+   "id": "7514c8b767",
+   "cls": "anthro",
+   "note": "Reading - AAPA Statement on Race and Racism",
+   "kind": "question",
+   "front": "According to the AAPA, where did the Western idea of race come from?",
+   "back": ""
+  },
+  {
+   "id": "c7346cafd6",
+   "cls": "anthro",
+   "note": "Reading - AAPA Statement on Race and Racism",
+   "kind": "question",
+   "front": "Why is genetic diversity highest in African populations?",
+   "back": ""
+  },
+  {
+   "id": "4c1ceb9066",
+   "cls": "anthro",
+   "note": "Reading - AAPA Statement on Race and Racism",
+   "kind": "question",
+   "front": "What does it mean that light skin evolved more than once, and why does that matter for race?",
+   "back": ""
+  },
+  {
+   "id": "2301620bc2",
+   "cls": "anthro",
+   "note": "Reading - AAPA Statement on Race and Racism",
+   "kind": "question",
+   "front": "In what sense is race \"real,\" and in what sense is it not?",
+   "back": ""
+  },
+  {
+   "id": "bb2aec84f1",
+   "cls": "anthro",
+   "note": "Reading - AAPA Statement on Race and Racism",
+   "kind": "question",
+   "front": "What is the difference between interpersonal and structural racism? Give an example of each.",
+   "back": ""
+  },
+  {
+   "id": "b34e70c6bc",
+   "cls": "anthro",
+   "note": "Reading - AAPA Statement on Race and Racism",
+   "kind": "question",
+   "front": "Explain in your own words: \"race is not biology, but racism affects biology.\"",
    "back": ""
   },
   {
@@ -2080,6 +3250,542 @@
    "note": "Reading - Ch 3 Evolutionary Thought and Theory",
    "kind": "question",
    "front": "How is the modern evolutionary synthesis different from the extended evolutionary synthesis?",
+   "back": ""
+  },
+  {
+   "id": "b299fe1fdb",
+   "cls": "anthro",
+   "note": "Reading - Larsen Ch 5 Biology in the Present",
+   "kind": "term",
+   "front": "Race (as Larsen uses it)",
+   "back": "the old idea that humans come in a few fixed biological types. A social invention, not an accurate picture of biology."
+  },
+  {
+   "id": "767843323c",
+   "cls": "anthro",
+   "note": "Reading - Larsen Ch 5 Biology in the Present",
+   "kind": "term",
+   "front": "Typological thinking",
+   "back": "sorting variation into fixed \"types.\" Caspari suggests our brains may lean this way by default, even when the variation is continuous."
+  },
+  {
+   "id": "5960becc35",
+   "cls": "anthro",
+   "note": "Reading - Larsen Ch 5 Biology in the Present",
+   "kind": "term",
+   "front": "Concordance",
+   "back": "whether different traits line up together. \"Racial\" traits *don't*: one trait splits people one way, another trait splits them a different way."
+  },
+  {
+   "id": "0037884eb5",
+   "cls": "anthro",
+   "note": "Reading - Larsen Ch 5 Biology in the Present",
+   "kind": "term",
+   "front": "Cline",
+   "back": "a gradual change in a trait from one population to the next (e.g. skin colour with latitude, blood type B from east Asia to western Europe)."
+  },
+  {
+   "id": "728be4a4e8",
+   "cls": "anthro",
+   "note": "Reading - Larsen Ch 5 Biology in the Present",
+   "kind": "term",
+   "front": "Personal genomics",
+   "back": "sequencing individual genomes. Shows each person has their own genetic signature, which makes racial boxes even harder to defend."
+  },
+  {
+   "id": "c4862f186f",
+   "cls": "anthro",
+   "note": "Reading - Larsen Ch 5 Biology in the Present",
+   "kind": "term",
+   "front": "Life history",
+   "back": "the pattern of growth, development, reproduction and aging across a lifetime."
+  },
+  {
+   "id": "b46f7ae199",
+   "cls": "anthro",
+   "note": "Reading - Larsen Ch 5 Biology in the Present",
+   "kind": "term",
+   "front": "Stressor",
+   "back": "anything that can upset the body's normal working (poor nutrition, smoking, disease, cold, low oxygen…)."
+  },
+  {
+   "id": "c1010d9d84",
+   "cls": "anthro",
+   "note": "Reading - Larsen Ch 5 Biology in the Present",
+   "kind": "term",
+   "front": "Secular trend",
+   "back": "a change in a body trait across generations (e.g. people getting taller as sanitation and food improve)."
+  },
+  {
+   "id": "9d4f14b662",
+   "cls": "anthro",
+   "note": "Reading - Larsen Ch 5 Biology in the Present",
+   "kind": "term",
+   "front": "Homeostasis",
+   "back": "keeping the body's internal conditions in a safe range. The goal of every kind of adaptation."
+  },
+  {
+   "id": "15b92de2a9",
+   "cls": "anthro",
+   "note": "Reading - Larsen Ch 5 Biology in the Present",
+   "kind": "term",
+   "front": "Four levels of adaptation",
+   "back": "genetic (inherited, population level) · developmental (during childhood, not reversible) · acclimatization (any age, reversible) · cultural (tools, clothes, behaviour)."
+  },
+  {
+   "id": "dd72b50978",
+   "cls": "anthro",
+   "note": "Reading - Larsen Ch 5 Biology in the Present",
+   "kind": "term",
+   "front": "Functional adaptation",
+   "back": "Frisancho's term for adaptations within one lifetime (developmental + acclimatization)."
+  },
+  {
+   "id": "c44acaaff5",
+   "cls": "anthro",
+   "note": "Reading - Larsen Ch 5 Biology in the Present",
+   "kind": "term",
+   "front": "Thrifty genotype",
+   "back": "Neel's (now weakly supported) idea that some groups carry genes that store energy efficiently, explaining high diabetes rates."
+  },
+  {
+   "id": "2dfb286961",
+   "cls": "anthro",
+   "note": "Reading - Larsen Ch 5 Biology in the Present",
+   "kind": "term",
+   "front": "Developmental programming",
+   "back": "poor nutrition before birth \"sets\" a child's metabolism, raising disease risk, and the effect can carry into the next generation."
+  },
+  {
+   "id": "af1866bbf4",
+   "cls": "anthro",
+   "note": "Reading - Larsen Ch 5 Biology in the Present",
+   "kind": "question",
+   "front": "Why does Larsen think long-distance ship travel helped create the idea of race?",
+   "back": ""
+  },
+  {
+   "id": "ee45d70aee",
+   "cls": "anthro",
+   "note": "Reading - Larsen Ch 5 Biology in the Present",
+   "kind": "question",
+   "front": "What did Boas's immigrant head-shape study show, and why did that hurt the race concept?",
+   "back": ""
+  },
+  {
+   "id": "5c05c2822c",
+   "cls": "anthro",
+   "note": "Reading - Larsen Ch 5 Biology in the Present",
+   "kind": "question",
+   "front": "What did Lewontin find about how much genetic variation \"races\" explain?",
+   "back": ""
+  },
+  {
+   "id": "b95746aabe",
+   "cls": "anthro",
+   "note": "Reading - Larsen Ch 5 Biology in the Present",
+   "kind": "question",
+   "front": "What does it mean that \"racial\" traits are not *concordant*?",
+   "back": ""
+  },
+  {
+   "id": "a3903e1f37",
+   "cls": "anthro",
+   "note": "Reading - Larsen Ch 5 Biology in the Present",
+   "kind": "question",
+   "front": "Give two examples from the chapter of height being shaped by environment, not just genes.",
+   "back": ""
+  },
+  {
+   "id": "00da023308",
+   "cls": "anthro",
+   "note": "Reading - Larsen Ch 5 Biology in the Present",
+   "kind": "question",
+   "front": "Name the four levels of adaptation and give one high-altitude example of at least two of them.",
+   "back": ""
+  },
+  {
+   "id": "aa08f2a901",
+   "cls": "anthro",
+   "note": "Reading - Larsen Ch 5 Biology in the Present",
+   "kind": "question",
+   "front": "Why is the \"thrifty genotype\" a weak explanation for high type 2 diabetes rates, and what is the better explanation?",
+   "back": ""
+  },
+  {
+   "id": "3b38c5d23f",
+   "cls": "anthro",
+   "note": "Week 10 - Archaeological Interpretation",
+   "kind": "term",
+   "front": "Interpretation",
+   "back": "making sense of evidence; how we get from data to knowledge about the past."
+  },
+  {
+   "id": "5375f1fca6",
+   "cls": "anthro",
+   "note": "Week 10 - Archaeological Interpretation",
+   "kind": "term",
+   "front": "Low / middle / high-level research",
+   "back": "ordering facts / linking facts to behaviour / answering big questions about the past."
+  },
+  {
+   "id": "9fded8dffb",
+   "cls": "anthro",
+   "note": "Week 10 - Archaeological Interpretation",
+   "kind": "term",
+   "front": "Middle-range theory",
+   "back": "methods that link material remains to human behaviour."
+  },
+  {
+   "id": "e44752a6a0",
+   "cls": "anthro",
+   "note": "Week 10 - Archaeological Interpretation",
+   "kind": "term",
+   "front": "Ethnoarchaeology",
+   "back": "studying living people to see how behaviour creates material remains."
+  },
+  {
+   "id": "f867042d8c",
+   "cls": "anthro",
+   "note": "Week 10 - Archaeological Interpretation",
+   "kind": "term",
+   "front": "Experimental archaeology",
+   "back": "recreating past technologies or processes to test ideas (e.g. making stone tools)."
+  },
+  {
+   "id": "dd54ab6487",
+   "cls": "anthro",
+   "note": "Week 10 - Archaeological Interpretation",
+   "kind": "term",
+   "front": "Conceptual framework / paradigm",
+   "back": "an underlying way of seeing the world that directs what we pay attention to. Judged as **useful or not**, not true or false (Salzman)."
+  },
+  {
+   "id": "97b81db5aa",
+   "cls": "anthro",
+   "note": "Week 10 - Archaeological Interpretation",
+   "kind": "term",
+   "front": "Culture history",
+   "back": "classifying material culture into \"cultures\" and periods in time and space (Thomsen's Three Ages; Pueblo I–III)."
+  },
+  {
+   "id": "f2ea9e9711",
+   "cls": "anthro",
+   "note": "Week 10 - Archaeological Interpretation",
+   "kind": "term",
+   "front": "Cultural ecology",
+   "back": "explaining culture change as adaptation to the environment."
+  },
+  {
+   "id": "f6b0e441fd",
+   "cls": "anthro",
+   "note": "Week 10 - Archaeological Interpretation",
+   "kind": "term",
+   "front": "Processual archaeology (\"New Archaeology\")",
+   "back": "1960s–80s, Lewis Binford; scientific method, reconstruct past ways of life, look for general laws of culture change."
+  },
+  {
+   "id": "a0a6b8dae0",
+   "cls": "anthro",
+   "note": "Week 10 - Archaeological Interpretation",
+   "kind": "term",
+   "front": "Post-processual / interpretive archaeology",
+   "back": "1980s on; meaning, individuals, symbolism, identity, many ways of knowing, collaboration with communities."
+  },
+  {
+   "id": "2e1f04299c",
+   "cls": "anthro",
+   "note": "Week 10 - Archaeological Interpretation",
+   "kind": "term",
+   "front": "Reflexivity",
+   "back": "thinking about how our own position in the present shapes how we see the past."
+  },
+  {
+   "id": "c333f516f0",
+   "cls": "anthro",
+   "note": "Week 10 - Archaeological Interpretation",
+   "kind": "term",
+   "front": "Synchronic vs. diachronic change",
+   "back": "across space at one time vs. through time."
+  },
+  {
+   "id": "941f364f0b",
+   "cls": "anthro",
+   "note": "Week 10 - Archaeological Interpretation",
+   "kind": "term",
+   "front": "Diffusion",
+   "back": "ideas or objects spreading from group to group."
+  },
+  {
+   "id": "d14f59d7cf",
+   "cls": "anthro",
+   "note": "Week 10 - Archaeological Interpretation",
+   "kind": "term",
+   "front": "Eurocentrism",
+   "back": "treating Europe's sites, viewpoints or methods as the standard."
+  },
+  {
+   "id": "d4a51c1c1a",
+   "cls": "anthro",
+   "note": "Week 10 - Archaeological Interpretation",
+   "kind": "term",
+   "front": "Androcentric",
+   "back": "male-centred (interpretation)."
+  },
+  {
+   "id": "71ef42f05e",
+   "cls": "anthro",
+   "note": "Week 10 - Archaeological Interpretation",
+   "kind": "term",
+   "front": "Feminist archaeology",
+   "back": "first exposes male bias and puts women in the record; later stresses **intersectionality** (experiences vary by age, class, ethnicity, sexuality)."
+  },
+  {
+   "id": "dcabce60a3",
+   "cls": "anthro",
+   "note": "Week 10 - Archaeological Interpretation",
+   "kind": "term",
+   "front": "Indigenous archaeology",
+   "back": "a framework led by Indigenous knowledge and priorities, countering Eurocentrism (e.g. Dr. Sonya Atalay)."
+  },
+  {
+   "id": "efdb88c632",
+   "cls": "anthro",
+   "note": "Week 10 - Archaeological Interpretation",
+   "kind": "term",
+   "front": "Pseudo-archaeology",
+   "back": "speculative explanations of the past that avoid or misuse archaeological methods."
+  },
+  {
+   "id": "8081a56db9",
+   "cls": "anthro",
+   "note": "Week 10 - Archaeological Interpretation",
+   "kind": "question",
+   "front": "Why does Matthew Johnson say facts are \"silent\" without theory?",
+   "back": ""
+  },
+  {
+   "id": "c6bc25e23b",
+   "cls": "anthro",
+   "note": "Week 10 - Archaeological Interpretation",
+   "kind": "question",
+   "front": "Explain low, middle and high-level research with an example of each.",
+   "back": ""
+  },
+  {
+   "id": "7a8f85004c",
+   "cls": "anthro",
+   "note": "Week 10 - Archaeological Interpretation",
+   "kind": "question",
+   "front": "Name two middle-range methods and say how each links objects to behaviour.",
+   "back": ""
+  },
+  {
+   "id": "eb65eb1e39",
+   "cls": "anthro",
+   "note": "Week 10 - Archaeological Interpretation",
+   "kind": "question",
+   "front": "Compare culture history, processual and post-processual archaeology.",
+   "back": ""
+  },
+  {
+   "id": "fe1a3a9a6e",
+   "cls": "anthro",
+   "note": "Week 10 - Archaeological Interpretation",
+   "kind": "question",
+   "front": "Give three theories for the collapse of the Indus Valley civilization and label each as ecological, social or ideological.",
+   "back": ""
+  },
+  {
+   "id": "72cfe03a8d",
+   "cls": "anthro",
+   "note": "Week 10 - Archaeological Interpretation",
+   "kind": "question",
+   "front": "How have interpretations of Venus figurines changed, and what does that show about bias?",
+   "back": ""
+  },
+  {
+   "id": "6dfa9f53cd",
+   "cls": "anthro",
+   "note": "Week 10 - Archaeological Interpretation",
+   "kind": "question",
+   "front": "What three questions help separate archaeology from pseudo-archaeology?",
+   "back": ""
+  },
+  {
+   "id": "91b8c37d0d",
+   "cls": "anthro",
+   "note": "Week 12 - Inequality, Identity and Ideology",
+   "kind": "term",
+   "front": "Unilinear cultural evolution",
+   "back": "the old, rejected idea that all societies climb the same ladder (\"savagery, barbarism, civilization\"). It reflected the ideology of its own time."
+  },
+  {
+   "id": "7f83ad2c7c",
+   "cls": "anthro",
+   "note": "Week 12 - Inequality, Identity and Ideology",
+   "kind": "term",
+   "front": "Egalitarian / ranked / stratified",
+   "back": "roughly equal / unequal prestige but similar access to resources / unequal access to resources and power."
+  },
+  {
+   "id": "af2c3d6afd",
+   "cls": "anthro",
+   "note": "Week 12 - Inequality, Identity and Ideology",
+   "kind": "term",
+   "front": "Band",
+   "back": "small, mobile, egalitarian group; leadership by consensus."
+  },
+  {
+   "id": "61f888fc03",
+   "cls": "anthro",
+   "note": "Week 12 - Inequality, Identity and Ideology",
+   "kind": "term",
+   "front": "Tribe",
+   "back": "independent communities united by kinship; informal leadership."
+  },
+  {
+   "id": "80fb5452ae",
+   "cls": "anthro",
+   "note": "Week 12 - Inequality, Identity and Ideology",
+   "kind": "term",
+   "front": "Chiefdom",
+   "back": "hereditary chief controls surplus; hierarchical but power not absolute."
+  },
+  {
+   "id": "d985ce8f3e",
+   "cls": "anthro",
+   "note": "Week 12 - Inequality, Identity and Ideology",
+   "kind": "term",
+   "front": "State",
+   "back": "elite-controlled surplus, stratification, specialists, formal government, cities, writing, army."
+  },
+  {
+   "id": "22fae0f413",
+   "cls": "anthro",
+   "note": "Week 12 - Inequality, Identity and Ideology",
+   "kind": "term",
+   "front": "Empire",
+   "back": "one state controls many other groups across a large territory, usually through military expansion."
+  },
+  {
+   "id": "1011b5b07a",
+   "cls": "anthro",
+   "note": "Week 12 - Inequality, Identity and Ideology",
+   "kind": "term",
+   "front": "Grave goods",
+   "back": "objects buried with the dead; their amount and quality hint at status."
+  },
+  {
+   "id": "6a3e5f7626",
+   "cls": "anthro",
+   "note": "Week 12 - Inequality, Identity and Ideology",
+   "kind": "term",
+   "front": "Megalith",
+   "back": "a massive stone monument (tombs, astronomical sites) such as Stonehenge."
+  },
+  {
+   "id": "29c01b8b44",
+   "cls": "anthro",
+   "note": "Week 12 - Inequality, Identity and Ideology",
+   "kind": "term",
+   "front": "Mit'a",
+   "back": "the Inca labour tax (men 16–60)."
+  },
+  {
+   "id": "d98b10fe63",
+   "cls": "anthro",
+   "note": "Week 12 - Inequality, Identity and Ideology",
+   "kind": "term",
+   "front": "Mitmaq",
+   "back": "Inca resettlement of groups to prevent rebellion."
+  },
+  {
+   "id": "2b557432eb",
+   "cls": "anthro",
+   "note": "Week 12 - Inequality, Identity and Ideology",
+   "kind": "term",
+   "front": "Tampu / chasqui",
+   "back": "Inca road stations a day's walk apart / relay runners carrying messages."
+  },
+  {
+   "id": "23b868ad8f",
+   "cls": "anthro",
+   "note": "Week 12 - Inequality, Identity and Ideology",
+   "kind": "term",
+   "front": "Identity",
+   "back": "who someone is or which groups they belong to; multiple, fluid and shifting."
+  },
+  {
+   "id": "6bbc30d49a",
+   "cls": "anthro",
+   "note": "Week 12 - Inequality, Identity and Ideology",
+   "kind": "term",
+   "front": "Ideology",
+   "back": "worldviews and beliefs, religious and also about people, equality and space."
+  },
+  {
+   "id": "b733ab020d",
+   "cls": "anthro",
+   "note": "Week 12 - Inequality, Identity and Ideology",
+   "kind": "term",
+   "front": "Tholos",
+   "back": "a beehive-shaped stone tomb built with corbelled (stepped-in) stones (Mycenae, from ~1400 BCE)."
+  },
+  {
+   "id": "e3eefd7b80",
+   "cls": "anthro",
+   "note": "Week 12 - Inequality, Identity and Ideology",
+   "kind": "question",
+   "front": "Why do archaeologists reject \"savagery, barbarism, civilization\"?",
+   "back": ""
+  },
+  {
+   "id": "e8dd03b8a9",
+   "cls": "anthro",
+   "note": "Week 12 - Inequality, Identity and Ideology",
+   "kind": "question",
+   "front": "What four kinds of evidence show social inequality in the archaeological record?",
+   "back": ""
+  },
+  {
+   "id": "394626e799",
+   "cls": "anthro",
+   "note": "Week 12 - Inequality, Identity and Ideology",
+   "kind": "question",
+   "front": "Compare bands, tribes, chiefdoms, states and empires on leadership and one archaeological indicator each.",
+   "back": ""
+  },
+  {
+   "id": "41785fab11",
+   "cls": "anthro",
+   "note": "Week 12 - Inequality, Identity and Ideology",
+   "kind": "question",
+   "front": "Which features are unique to states, rather than shared with chiefdoms?",
+   "back": ""
+  },
+  {
+   "id": "1fc5dcabb9",
+   "cls": "anthro",
+   "note": "Week 12 - Inequality, Identity and Ideology",
+   "kind": "question",
+   "front": "How did the Inca control such a large empire?",
+   "back": ""
+  },
+  {
+   "id": "0e2c071171",
+   "cls": "anthro",
+   "note": "Week 12 - Inequality, Identity and Ideology",
+   "kind": "question",
+   "front": "Why is individual identity hard to reconstruct, and what do archaeologists look for instead?",
+   "back": ""
+  },
+  {
+   "id": "0e401bcb45",
+   "cls": "anthro",
+   "note": "Week 12 - Inequality, Identity and Ideology",
+   "kind": "question",
+   "front": "Give two kinds of evidence for past ideology, with an example of each.",
    "back": ""
   },
   {
@@ -2723,6 +4429,886 @@
    "back": ""
   },
   {
+   "id": "26d3d17ac3",
+   "cls": "anthro",
+   "note": "Week 5 - Paleoanthropology",
+   "kind": "term",
+   "front": "Hominin",
+   "back": "a habitually bipedal ape; modern humans plus all extinct human species and their direct ancestors."
+  },
+  {
+   "id": "18602ddbd2",
+   "cls": "anthro",
+   "note": "Week 5 - Paleoanthropology",
+   "kind": "term",
+   "front": "Isotope / half-life",
+   "back": "a version of an element with a different number of neutrons; radioactive ones decay at a fixed rate (half-life), so the amount left works like a clock."
+  },
+  {
+   "id": "11b7f4d323",
+   "cls": "anthro",
+   "note": "Week 5 - Paleoanthropology",
+   "kind": "term",
+   "front": "Potassium-argon (K-Ar) dating",
+   "back": "dates volcanic layers from how much potassium-40 has decayed into argon. Fossils between two dated layers get a minimum and maximum age."
+  },
+  {
+   "id": "ec33b7ae21",
+   "cls": "anthro",
+   "note": "Week 5 - Paleoanthropology",
+   "kind": "term",
+   "front": "Radiocarbon (C-14) dating",
+   "back": "living things stop taking in carbon-14 when they die; it decays with a half-life of 5,730 years. Only works up to ~50,000 years."
+  },
+  {
+   "id": "cfa6e38943",
+   "cls": "anthro",
+   "note": "Week 5 - Paleoanthropology",
+   "kind": "term",
+   "front": "Stratigraphy",
+   "back": "reading the order of layers in the ground (lower = older)."
+  },
+  {
+   "id": "0402777d2b",
+   "cls": "anthro",
+   "note": "Week 5 - Paleoanthropology",
+   "kind": "term",
+   "front": "Foramen magnum",
+   "back": "the hole in the skull base where the spinal cord exits. Further forward (anterior) = head balanced on top of an upright spine = bipedal."
+  },
+  {
+   "id": "9550e85484",
+   "cls": "anthro",
+   "note": "Week 5 - Paleoanthropology",
+   "kind": "term",
+   "front": "Prognathism",
+   "back": "a face that juts forward."
+  },
+  {
+   "id": "9f1f66a1f9",
+   "cls": "anthro",
+   "note": "Week 5 - Paleoanthropology",
+   "kind": "term",
+   "front": "Sagittal crest",
+   "back": "a bony ridge along the top of the skull that anchors huge chewing muscles (paranthropines)."
+  },
+  {
+   "id": "107e11f84f",
+   "cls": "anthro",
+   "note": "Week 5 - Paleoanthropology",
+   "kind": "term",
+   "front": "Gracile vs. robust australopithecines",
+   "back": "lighter-built *Australopithecus* vs. heavy-jawed *Paranthropus*."
+  },
+  {
+   "id": "4f2764199d",
+   "cls": "anthro",
+   "note": "Week 5 - Paleoanthropology",
+   "kind": "term",
+   "front": "Oldowan tools",
+   "back": "the first common stone-tool tradition (~2.6 mya): a hammerstone strikes a core to knock off sharp flakes."
+  },
+  {
+   "id": "473bd895e2",
+   "cls": "anthro",
+   "note": "Week 5 - Paleoanthropology",
+   "kind": "term",
+   "front": "Acheulean tools",
+   "back": "later, more standardized two-sided (**bifacial**) tools such as handaxes, cleavers and picks (from ~1.6 mya, *H. erectus*)."
+  },
+  {
+   "id": "3a3577ff56",
+   "cls": "anthro",
+   "note": "Week 5 - Paleoanthropology",
+   "kind": "term",
+   "front": "Levallois technique",
+   "back": "a \"prepared core\" method: shape the core first so the flake comes off in a planned shape."
+  },
+  {
+   "id": "fc9d7085de",
+   "cls": "anthro",
+   "note": "Week 5 - Paleoanthropology",
+   "kind": "term",
+   "front": "Encephalization",
+   "back": "brain size increasing relative to body size over time."
+  },
+  {
+   "id": "d8184506ba",
+   "cls": "anthro",
+   "note": "Week 5 - Paleoanthropology",
+   "kind": "question",
+   "front": "How does potassium-argon dating work, and why do we need stratigraphy alongside it?",
+   "back": ""
+  },
+  {
+   "id": "f939cadbfa",
+   "cls": "anthro",
+   "note": "Week 5 - Paleoanthropology",
+   "kind": "question",
+   "front": "Why can't radiocarbon dating be used on a 2-million-year-old fossil?",
+   "back": ""
+  },
+  {
+   "id": "97bf1adf44",
+   "cls": "anthro",
+   "note": "Week 5 - Paleoanthropology",
+   "kind": "question",
+   "front": "List four skeletal features that show a hominin was bipedal.",
+   "back": ""
+  },
+  {
+   "id": "4d7a0f87b1",
+   "cls": "anthro",
+   "note": "Week 5 - Paleoanthropology",
+   "kind": "question",
+   "front": "Compare australopithecines and paranthropines: what's similar and what's different?",
+   "back": ""
+  },
+  {
+   "id": "d8035587ac",
+   "cls": "anthro",
+   "note": "Week 5 - Paleoanthropology",
+   "kind": "question",
+   "front": "Why is *Homo habilis* no longer thought to be the first toolmaker?",
+   "back": ""
+  },
+  {
+   "id": "2467cbf30d",
+   "cls": "anthro",
+   "note": "Week 5 - Paleoanthropology",
+   "kind": "question",
+   "front": "What made *Homo erectus* different from earlier hominins? Name two places it reached outside Africa.",
+   "back": ""
+  },
+  {
+   "id": "b50a9702f3",
+   "cls": "anthro",
+   "note": "Week 5 - Paleoanthropology",
+   "kind": "question",
+   "front": "What evidence shows that modern humans interbred with Neanderthals and Denisovans?",
+   "back": ""
+  },
+  {
+   "id": "6b866006bd",
+   "cls": "anthro",
+   "note": "Week 6 - Human Variation and Adaptability",
+   "kind": "term",
+   "front": "Serial founder effect",
+   "back": "each new group that migrates carries a smaller sample of the original genetic variation, so diversity falls step by step with distance from Africa."
+  },
+  {
+   "id": "1835dfa70a",
+   "cls": "anthro",
+   "note": "Week 6 - Human Variation and Adaptability",
+   "kind": "term",
+   "front": "Cline / clinal variation",
+   "back": "a trait that changes gradually across geography instead of falling into separate groups."
+  },
+  {
+   "id": "8619268bd7",
+   "cls": "anthro",
+   "note": "Week 6 - Human Variation and Adaptability",
+   "kind": "term",
+   "front": "Scientific racism",
+   "back": "using physical differences to rank human \"types,\" which gave fake scientific support to existing prejudice (Blumenbach, Morton, Galton)."
+  },
+  {
+   "id": "d974e30f58",
+   "cls": "anthro",
+   "note": "Week 6 - Human Variation and Adaptability",
+   "kind": "term",
+   "front": "Environmental stress",
+   "back": "any outside condition that can harm the body's systems (heat, cold, UV, altitude…). A person has to cope with *all* of them at once."
+  },
+  {
+   "id": "fb2d44c710",
+   "cls": "anthro",
+   "note": "Week 6 - Human Variation and Adaptability",
+   "kind": "term",
+   "front": "Adaptation",
+   "back": "the ability to deal with environmental stress. It can be genetic (natural selection), physiological (during one lifetime) or behavioural/cultural."
+  },
+  {
+   "id": "79d96a085f",
+   "cls": "anthro",
+   "note": "Week 6 - Human Variation and Adaptability",
+   "kind": "term",
+   "front": "Plasticity",
+   "back": "the body's ability to change during a lifetime in response to its environment (e.g. tanning)."
+  },
+  {
+   "id": "41a67c253e",
+   "cls": "anthro",
+   "note": "Week 6 - Human Variation and Adaptability",
+   "kind": "term",
+   "front": "Macroenvironment / microenvironment",
+   "back": "the big natural environment vs. the small \"artificial\" one we build with culture (clothes, houses, fire)."
+  },
+  {
+   "id": "fb1b847001",
+   "cls": "anthro",
+   "note": "Week 6 - Human Variation and Adaptability",
+   "kind": "term",
+   "front": "Bergmann's rule",
+   "back": "in colder places, bodies tend to be bigger and bulkier (more mass makes more heat)."
+  },
+  {
+   "id": "6c05c3e53a",
+   "cls": "anthro",
+   "note": "Week 6 - Human Variation and Adaptability",
+   "kind": "term",
+   "front": "Allen's rule",
+   "back": "in colder places, limbs tend to be shorter (less surface area loses less heat); in hot places, limbs are longer."
+  },
+  {
+   "id": "47d16f2ce2",
+   "cls": "anthro",
+   "note": "Week 6 - Human Variation and Adaptability",
+   "kind": "term",
+   "front": "Melanin",
+   "back": "the pigment in the skin's outer layer that sets skin colour and absorbs UV light."
+  },
+  {
+   "id": "8b9a17e684",
+   "cls": "anthro",
+   "note": "Week 6 - Human Variation and Adaptability",
+   "kind": "term",
+   "front": "Lactase persistence",
+   "back": "keeping the ability to digest milk sugar (lactose) into adulthood, instead of losing it after weaning."
+  },
+  {
+   "id": "1825a7f06e",
+   "cls": "anthro",
+   "note": "Week 6 - Human Variation and Adaptability",
+   "kind": "term",
+   "front": "Convergent evolution",
+   "back": "the same trait evolving separately in different groups (lactase persistence arose at least 3 times)."
+  },
+  {
+   "id": "7f8d8fda82",
+   "cls": "anthro",
+   "note": "Week 6 - Human Variation and Adaptability",
+   "kind": "term",
+   "front": "Systemic racism",
+   "back": "racism built into a society's major institutions (economy, politics, education, health care), not just individual attitudes."
+  },
+  {
+   "id": "1ad3d52219",
+   "cls": "anthro",
+   "note": "Week 6 - Human Variation and Adaptability",
+   "kind": "question",
+   "front": "Why is genetic diversity highest in Africa and lower the farther you go from it?",
+   "back": ""
+  },
+  {
+   "id": "d554a22539",
+   "cls": "anthro",
+   "note": "Week 6 - Human Variation and Adaptability",
+   "kind": "question",
+   "front": "What does it mean that human variation is *clinal*, and why does that make biological \"races\" impossible to define?",
+   "back": ""
+  },
+  {
+   "id": "9d61da7783",
+   "cls": "anthro",
+   "note": "Week 6 - Human Variation and Adaptability",
+   "kind": "question",
+   "front": "Name the three kinds of human adaptation, with one example of each.",
+   "back": ""
+  },
+  {
+   "id": "8be52dddb6",
+   "cls": "anthro",
+   "note": "Week 6 - Human Variation and Adaptability",
+   "kind": "question",
+   "front": "Explain Bergmann's and Allen's rules using heat production vs. heat loss.",
+   "back": ""
+  },
+  {
+   "id": "52c1aa0daa",
+   "cls": "anthro",
+   "note": "Week 6 - Human Variation and Adaptability",
+   "kind": "question",
+   "front": "Why does skin colour line up with UV levels? Explain the melanin vs. vitamin D trade-off.",
+   "back": ""
+  },
+  {
+   "id": "9be876bbef",
+   "cls": "anthro",
+   "note": "Week 6 - Human Variation and Adaptability",
+   "kind": "question",
+   "front": "How does lactase persistence show culture driving natural selection? Why is it an example of convergent evolution?",
+   "back": ""
+  },
+  {
+   "id": "6b230baa57",
+   "cls": "anthro",
+   "note": "Week 6 - Human Variation and Adaptability",
+   "kind": "question",
+   "front": "What does the AAPA mean when it says race isn't biological but racism has biological consequences? Give one example from lecture.",
+   "back": ""
+  },
+  {
+   "id": "784d04e5a8",
+   "cls": "anthro",
+   "note": "Week 7 - Bioarchaeology",
+   "kind": "term",
+   "front": "Bioarchaeology",
+   "back": "the study of human remains from archaeological sites."
+  },
+  {
+   "id": "4668b3fc95",
+   "cls": "anthro",
+   "note": "Week 7 - Bioarchaeology",
+   "kind": "term",
+   "front": "Forensic anthropology",
+   "back": "identifying recently deceased people from their skeletons and teeth, often for courts."
+  },
+  {
+   "id": "005c0018f3",
+   "cls": "anthro",
+   "note": "Week 7 - Bioarchaeology",
+   "kind": "term",
+   "front": "Modeling vs. remodeling",
+   "back": "modeling builds the skeleton during growth; remodeling replaces bone throughout life (roughly every 7 years), balancing cost against mechanical need."
+  },
+  {
+   "id": "dba4eb47e5",
+   "cls": "anthro",
+   "note": "Week 7 - Bioarchaeology",
+   "kind": "term",
+   "front": "Osteobiography",
+   "back": "a \"life history\" of one person read from their skeleton (identity, work, health, experience). Less biased than written history, which mostly records elites and men."
+  },
+  {
+   "id": "966eef1052",
+   "cls": "anthro",
+   "note": "Week 7 - Bioarchaeology",
+   "kind": "term",
+   "front": "Paleodemography",
+   "back": "studying the structure of past populations (age, sex, death rates)."
+  },
+  {
+   "id": "1c120cffeb",
+   "cls": "anthro",
+   "note": "Week 7 - Bioarchaeology",
+   "kind": "term",
+   "front": "Sexual dimorphism",
+   "back": "body differences between males and females; in the skeleton mostly from testosterone-driven growth at puberty."
+  },
+  {
+   "id": "2915ee9319",
+   "cls": "anthro",
+   "note": "Week 7 - Bioarchaeology",
+   "kind": "term",
+   "front": "Biological vs. chronological age",
+   "back": "age estimated from skeletal development vs. actual age in years."
+  },
+  {
+   "id": "437627a1a2",
+   "cls": "anthro",
+   "note": "Week 7 - Bioarchaeology",
+   "kind": "term",
+   "front": "Epiphysis / diaphysis",
+   "back": "the end of a long bone vs. its shaft. They fuse at known ages during growth."
+  },
+  {
+   "id": "5573356e6c",
+   "cls": "anthro",
+   "note": "Week 7 - Bioarchaeology",
+   "kind": "term",
+   "front": "Pubic symphysis",
+   "back": "the joint at the front of the pelvis; its surface changes with age in adults."
+  },
+  {
+   "id": "36c604293a",
+   "cls": "anthro",
+   "note": "Week 7 - Bioarchaeology",
+   "kind": "term",
+   "front": "Dental attrition",
+   "back": "tooth wear; shows diet hardness and roughly tracks age."
+  },
+  {
+   "id": "baa3063acf",
+   "cls": "anthro",
+   "note": "Week 7 - Bioarchaeology",
+   "kind": "term",
+   "front": "Linear enamel hypoplasia (LEH)",
+   "back": "lines in tooth enamel showing periods of stress (illness, poor food) during childhood."
+  },
+  {
+   "id": "0332d644ce",
+   "cls": "anthro",
+   "note": "Week 7 - Bioarchaeology",
+   "kind": "term",
+   "front": "Paleopathology",
+   "back": "the study of disease in the past."
+  },
+  {
+   "id": "326e77be02",
+   "cls": "anthro",
+   "note": "Week 7 - Bioarchaeology",
+   "kind": "term",
+   "front": "Cribra orbitalia / porotic hyperostosis",
+   "back": "porous bone in the eye sockets / skull, linked to anemia (e.g. maize-heavy diets, parasites)."
+  },
+  {
+   "id": "d3da813e99",
+   "cls": "anthro",
+   "note": "Week 7 - Bioarchaeology",
+   "kind": "term",
+   "front": "Stable isotope analysis",
+   "back": "carbon and nitrogen ratios in bone show diet (plant types, land vs. sea food, how much animal protein)."
+  },
+  {
+   "id": "23d8bb7cdb",
+   "cls": "anthro",
+   "note": "Week 7 - Bioarchaeology",
+   "kind": "term",
+   "front": "Strontium isotopes",
+   "back": "vary with local bedrock, so they show where someone grew up and whether they migrated."
+  },
+  {
+   "id": "ac29d65201",
+   "cls": "anthro",
+   "note": "Week 7 - Bioarchaeology",
+   "kind": "term",
+   "front": "aDNA",
+   "back": "ancient DNA from bones and teeth."
+  },
+  {
+   "id": "b7978351c4",
+   "cls": "anthro",
+   "note": "Week 7 - Bioarchaeology",
+   "kind": "term",
+   "front": "Dental calculus",
+   "back": "hardened plaque that traps food proteins, pathogen DNA and oral bacteria."
+  },
+  {
+   "id": "6f03f42b48",
+   "cls": "anthro",
+   "note": "Week 7 - Bioarchaeology",
+   "kind": "question",
+   "front": "Why does the skeleton record more about a person's life than other archaeological materials?",
+   "back": ""
+  },
+  {
+   "id": "22f46d0160",
+   "cls": "anthro",
+   "note": "Week 7 - Bioarchaeology",
+   "kind": "question",
+   "front": "Why is sex estimation easier in adults, while age estimation is more precise in children?",
+   "back": ""
+  },
+  {
+   "id": "3fa6f630de",
+   "cls": "anthro",
+   "note": "Week 7 - Bioarchaeology",
+   "kind": "question",
+   "front": "Name three skull traits and two pelvis traits used to estimate sex.",
+   "back": ""
+  },
+  {
+   "id": "1c66c8b2f6",
+   "cls": "anthro",
+   "note": "Week 7 - Bioarchaeology",
+   "kind": "question",
+   "front": "What is an osteobiography, and why can it be less biased than written history?",
+   "back": ""
+  },
+  {
+   "id": "c43159045a",
+   "cls": "anthro",
+   "note": "Week 7 - Bioarchaeology",
+   "kind": "question",
+   "front": "What happened to dental health with the origins of agriculture, and why?",
+   "back": ""
+  },
+  {
+   "id": "6aaff567fd",
+   "cls": "anthro",
+   "note": "Week 7 - Bioarchaeology",
+   "kind": "question",
+   "front": "What do carbon, nitrogen and strontium isotopes each tell us?",
+   "back": ""
+  },
+  {
+   "id": "cb52b205f3",
+   "cls": "anthro",
+   "note": "Week 7 - Bioarchaeology",
+   "kind": "question",
+   "front": "What kinds of information can dental calculus preserve?",
+   "back": ""
+  },
+  {
+   "id": "2a34b2211d",
+   "cls": "anthro",
+   "note": "Week 8 - Archaeological Practice and Ethics",
+   "kind": "term",
+   "front": "Antiquarianism",
+   "back": "an elite hobby of visiting, describing and collecting old objects; not anthropology, because it isn't about people."
+  },
+  {
+   "id": "1370a95b2c",
+   "cls": "anthro",
+   "note": "Week 8 - Archaeological Practice and Ethics",
+   "kind": "term",
+   "front": "Cabinet of curiosities",
+   "back": "a private collection of odd and ancient objects (e.g. Ole Worm's 17th-century museum)."
+  },
+  {
+   "id": "532ec6afef",
+   "cls": "anthro",
+   "note": "Week 8 - Archaeological Practice and Ethics",
+   "kind": "term",
+   "front": "Stratigraphy",
+   "back": "the study of layers of natural and cultural deposits."
+  },
+  {
+   "id": "2123a63bd0",
+   "cls": "anthro",
+   "note": "Week 8 - Archaeological Practice and Ethics",
+   "kind": "term",
+   "front": "Law of superposition",
+   "back": "in layered deposits, lower layers are older than upper ones."
+  },
+  {
+   "id": "5480e577e9",
+   "cls": "anthro",
+   "note": "Week 8 - Archaeological Practice and Ethics",
+   "kind": "term",
+   "front": "Three-Age System",
+   "back": "Thomsen's Stone, Bronze and Iron Age classification."
+  },
+  {
+   "id": "261e7923b1",
+   "cls": "anthro",
+   "note": "Week 8 - Archaeological Practice and Ethics",
+   "kind": "term",
+   "front": "Four-field approach",
+   "back": "cultural, linguistic, biological anthropology and archaeology taught together (Franz Boas, Columbia)."
+  },
+  {
+   "id": "5f3007524c",
+   "cls": "anthro",
+   "note": "Week 8 - Archaeological Practice and Ethics",
+   "kind": "term",
+   "front": "CRM (Cultural Resource Management)",
+   "back": "archaeology done because development (roads, buildings) is about to disturb a site; funded by developers or government."
+  },
+  {
+   "id": "1643003864",
+   "cls": "anthro",
+   "note": "Week 8 - Archaeological Practice and Ethics",
+   "kind": "term",
+   "front": "NHPA (1966)",
+   "back": "US law requiring archaeological assessment before federal projects; the foundation of CRM."
+  },
+  {
+   "id": "d00e423685",
+   "cls": "anthro",
+   "note": "Week 8 - Archaeological Practice and Ethics",
+   "kind": "term",
+   "front": "NAGPRA (1990)",
+   "back": "US law protecting Native American rights to ancestral remains and heritage; requires consultation and repatriation."
+  },
+  {
+   "id": "06432b6340",
+   "cls": "anthro",
+   "note": "Week 8 - Archaeological Practice and Ethics",
+   "kind": "term",
+   "front": "Repatriation",
+   "back": "returning remains or objects to the descendant community."
+  },
+  {
+   "id": "f1aaccce9f",
+   "cls": "anthro",
+   "note": "Week 8 - Archaeological Practice and Ethics",
+   "kind": "term",
+   "front": "Ethics / code of ethics",
+   "back": "a group's moral principles for best practice (e.g. SAA Principles, CAA Principles of Ethical Conduct)."
+  },
+  {
+   "id": "5e393f5f37",
+   "cls": "anthro",
+   "note": "Week 8 - Archaeological Practice and Ethics",
+   "kind": "term",
+   "front": "Ethical dilemma",
+   "back": "a situation where obeying one moral rule means breaking another."
+  },
+  {
+   "id": "18dafc1b43",
+   "cls": "anthro",
+   "note": "Week 8 - Archaeological Practice and Ethics",
+   "kind": "term",
+   "front": "Pseudo-archaeology",
+   "back": "speculative explanations that misuse archaeological methods (see Week 10 - Archaeological Interpretation)."
+  },
+  {
+   "id": "35158e65cb",
+   "cls": "anthro",
+   "note": "Week 8 - Archaeological Practice and Ethics",
+   "kind": "question",
+   "front": "Why is antiquarianism not considered anthropology?",
+   "back": ""
+  },
+  {
+   "id": "d5a4b9452d",
+   "cls": "anthro",
+   "note": "Week 8 - Archaeological Practice and Ethics",
+   "kind": "question",
+   "front": "How did 19th-century geology change archaeology? What is the law of superposition?",
+   "back": ""
+  },
+  {
+   "id": "6c0aaf660c",
+   "cls": "anthro",
+   "note": "Week 8 - Archaeological Practice and Ethics",
+   "kind": "question",
+   "front": "How did archaeology help challenge racist ideas about the North American mounds?",
+   "back": ""
+  },
+  {
+   "id": "c577e69739",
+   "cls": "anthro",
+   "note": "Week 8 - Archaeological Practice and Ethics",
+   "kind": "question",
+   "front": "What do the NHPA and NAGPRA each do?",
+   "back": ""
+  },
+  {
+   "id": "25849eb039",
+   "cls": "anthro",
+   "note": "Week 8 - Archaeological Practice and Ethics",
+   "kind": "question",
+   "front": "Compare academic archaeology and CRM on funding, location and timing.",
+   "back": ""
+  },
+  {
+   "id": "aee766d495",
+   "cls": "anthro",
+   "note": "Week 8 - Archaeological Practice and Ethics",
+   "kind": "question",
+   "front": "What was the debate over Kennewick Man, and how was it resolved in court?",
+   "back": ""
+  },
+  {
+   "id": "9e2585b105",
+   "cls": "anthro",
+   "note": "Week 8 - Archaeological Practice and Ethics",
+   "kind": "question",
+   "front": "Why do shows like \"American Digger\" worry archaeologists?",
+   "back": ""
+  },
+  {
+   "id": "d3501730a2",
+   "cls": "anthro",
+   "note": "Week 9 - The Archaeological Record",
+   "kind": "term",
+   "front": "Artifact",
+   "back": "a portable object made or modified by people (tool, pot, bead)."
+  },
+  {
+   "id": "18e8f3ada0",
+   "cls": "anthro",
+   "note": "Week 9 - The Archaeological Record",
+   "kind": "term",
+   "front": "Ecofact",
+   "back": "natural remains that show human activity: plant and animal remains, sediments."
+  },
+  {
+   "id": "88fb5bff99",
+   "cls": "anthro",
+   "note": "Week 9 - The Archaeological Record",
+   "kind": "term",
+   "front": "Feature",
+   "back": "something made by people that **can't be moved** without destroying it (hearth, wall, pit, posthole)."
+  },
+  {
+   "id": "9d5d4d6a8d",
+   "cls": "anthro",
+   "note": "Week 9 - The Archaeological Record",
+   "kind": "term",
+   "front": "Site",
+   "back": "a place with evidence of past human activity."
+  },
+  {
+   "id": "e9ac1522fe",
+   "cls": "anthro",
+   "note": "Week 9 - The Archaeological Record",
+   "kind": "term",
+   "front": "Cultural landscape",
+   "back": "a whole landscape shaped by and meaningful to people (Bamiyan Valley, Chilkoot Trail)."
+  },
+  {
+   "id": "a4582c125c",
+   "cls": "anthro",
+   "note": "Week 9 - The Archaeological Record",
+   "kind": "term",
+   "front": "Site formation processes",
+   "back": "everything that creates and changes a site over time. **Natural** (weather, animals, erosion) vs. **cultural** (occupation, demolition, abandonment, farming, looting)."
+  },
+  {
+   "id": "a2fec7d345",
+   "cls": "anthro",
+   "note": "Week 9 - The Archaeological Record",
+   "kind": "term",
+   "front": "Taphonomy",
+   "back": "how natural and cultural forces together shape what ends up in the record."
+  },
+  {
+   "id": "fb14d16880",
+   "cls": "anthro",
+   "note": "Week 9 - The Archaeological Record",
+   "kind": "term",
+   "front": "Bioturbation",
+   "back": "disturbance by living things (burrowing animals, roots)."
+  },
+  {
+   "id": "d3e21243cb",
+   "cls": "anthro",
+   "note": "Week 9 - The Archaeological Record",
+   "kind": "term",
+   "front": "Material/preservation bias",
+   "back": "the record over-represents things that survive (stone, ceramics) and under-represents organics (wood, cloth, food)."
+  },
+  {
+   "id": "59d45434ca",
+   "cls": "anthro",
+   "note": "Week 9 - The Archaeological Record",
+   "kind": "term",
+   "front": "Anaerobic",
+   "back": "without oxygen, so bacteria can't break things down."
+  },
+  {
+   "id": "1454f32f13",
+   "cls": "anthro",
+   "note": "Week 9 - The Archaeological Record",
+   "kind": "term",
+   "front": "Survey",
+   "back": "searching for sites. **Surface** (walking), **aerial** (photos, drones, satellites, LiDAR), **geophysical** (GPR, magnetometry, electrical resistivity)."
+  },
+  {
+   "id": "52543f28e3",
+   "cls": "anthro",
+   "note": "Week 9 - The Archaeological Record",
+   "kind": "term",
+   "front": "LiDAR",
+   "back": "laser scanning from the air that \"sees\" through vegetation to the ground surface."
+  },
+  {
+   "id": "8278353771",
+   "cls": "anthro",
+   "note": "Week 9 - The Archaeological Record",
+   "kind": "term",
+   "front": "Judgmental vs. probabilistic sampling",
+   "back": "choosing where to look by expert judgment vs. by a random/statistical method."
+  },
+  {
+   "id": "a9a880c43c",
+   "cls": "anthro",
+   "note": "Week 9 - The Archaeological Record",
+   "kind": "term",
+   "front": "Ground-truthing",
+   "back": "checking a possible site on the ground, e.g. with **shovel test pits (STPs)**."
+  },
+  {
+   "id": "3c1fd39329",
+   "cls": "anthro",
+   "note": "Week 9 - The Archaeological Record",
+   "kind": "term",
+   "front": "Datum point",
+   "back": "a fixed reference point from which the excavation grid and all measurements are taken."
+  },
+  {
+   "id": "b324516a53",
+   "cls": "anthro",
+   "note": "Week 9 - The Archaeological Record",
+   "kind": "term",
+   "front": "In situ",
+   "back": "an object in its original position."
+  },
+  {
+   "id": "e0b183bd68",
+   "cls": "anthro",
+   "note": "Week 9 - The Archaeological Record",
+   "kind": "term",
+   "front": "Context",
+   "back": "an object's exact position and associations (layer, feature, neighbouring finds). Without it, an artifact loses most of its meaning."
+  },
+  {
+   "id": "0207336d4c",
+   "cls": "anthro",
+   "note": "Week 9 - The Archaeological Record",
+   "kind": "term",
+   "front": "Plan view / profile",
+   "back": "a map from above / a drawing of the side wall showing layers."
+  },
+  {
+   "id": "b978a6bef6",
+   "cls": "anthro",
+   "note": "Week 9 - The Archaeological Record",
+   "kind": "term",
+   "front": "Flotation",
+   "back": "washing soil samples in water so seeds and charcoal float out."
+  },
+  {
+   "id": "3e0a3f7811",
+   "cls": "anthro",
+   "note": "Week 9 - The Archaeological Record",
+   "kind": "question",
+   "front": "What's the difference between an artifact, an ecofact and a feature? Give an example of each.",
+   "back": ""
+  },
+  {
+   "id": "c076b8df71",
+   "cls": "anthro",
+   "note": "Week 9 - The Archaeological Record",
+   "kind": "question",
+   "front": "What are site formation processes? Give two natural and two cultural examples.",
+   "back": ""
+  },
+  {
+   "id": "5acb76287e",
+   "cls": "anthro",
+   "note": "Week 9 - The Archaeological Record",
+   "kind": "question",
+   "front": "Why does the archaeological record have a preservation bias?",
+   "back": ""
+  },
+  {
+   "id": "ec7bf8489f",
+   "cls": "anthro",
+   "note": "Week 9 - The Archaeological Record",
+   "kind": "question",
+   "front": "Name the three kinds of environment that give exceptional preservation, with one example each.",
+   "back": ""
+  },
+  {
+   "id": "86285753ba",
+   "cls": "anthro",
+   "note": "Week 9 - The Archaeological Record",
+   "kind": "question",
+   "front": "List the seven stages of archaeological research in order.",
+   "back": ""
+  },
+  {
+   "id": "bff132b34e",
+   "cls": "anthro",
+   "note": "Week 9 - The Archaeological Record",
+   "kind": "question",
+   "front": "Compare surface, aerial and geophysical survey.",
+   "back": ""
+  },
+  {
+   "id": "286ffb0e50",
+   "cls": "anthro",
+   "note": "Week 9 - The Archaeological Record",
+   "kind": "question",
+   "front": "Why is recording context so important, given that excavation is destructive?",
+   "back": ""
+  },
+  {
    "id": "e8c2c5fd0c",
    "cls": "business",
    "note": "01 - Course Intro and the Case Method",
@@ -2923,6 +5509,38 @@
    "back": ""
   },
   {
+   "id": "7d3447ffd5",
+   "cls": "business",
+   "note": "Class Discussion Playbook",
+   "kind": "question",
+   "front": "What separates a 5–7 contribution day from an 8–10 day?",
+   "back": ""
+  },
+  {
+   "id": "4314ee9afe",
+   "cls": "business",
+   "note": "Class Discussion Playbook",
+   "kind": "question",
+   "front": "Turn this into a \"number + comparison + so what\" comment: *the current ratio falls from 2.40 to 0.27*.",
+   "back": ""
+  },
+  {
+   "id": "9134d45be7",
+   "cls": "business",
+   "note": "Class Discussion Playbook",
+   "kind": "question",
+   "front": "What should you say instead of a plain \"yes, approve the loan\"?",
+   "back": ""
+  },
+  {
+   "id": "3abf94ac01",
+   "cls": "business",
+   "note": "Class Discussion Playbook",
+   "kind": "question",
+   "front": "Which three numbers would you memorize before a Day 2 class?",
+   "back": ""
+  },
+  {
    "id": "d009c5a8eb",
    "cls": "business",
    "note": "FAM Study Guide",
@@ -2960,6 +5578,550 @@
    "note": "FAM Study Guide",
    "kind": "question",
    "front": "How do you adjust the plug for a seasonal business?",
+   "back": ""
+  },
+  {
+   "id": "20490cf083",
+   "cls": "business",
+   "note": "Marketing 01 - Marketing Management Framework",
+   "kind": "term",
+   "front": "Marketing",
+   "back": "the link between a company and the people who buy its products; it creates and keeps *profitable* customer relationships."
+  },
+  {
+   "id": "3c92c65fa9",
+   "cls": "business",
+   "note": "Marketing 01 - Marketing Management Framework",
+   "kind": "term",
+   "front": "Marketing challenge",
+   "back": "the problem the company wants to fix plus the number it wants to move (e.g. more store visits, more profit per customer). Defined first so you can measure success later."
+  },
+  {
+   "id": "d9f737857f",
+   "cls": "business",
+   "note": "Marketing 01 - Marketing Management Framework",
+   "kind": "term",
+   "front": "Internal analysis",
+   "back": "what the company itself is able to do: finance, marketing, operations, human resources (strengths and weaknesses)."
+  },
+  {
+   "id": "c134ea7563",
+   "cls": "business",
+   "note": "Marketing 01 - Marketing Management Framework",
+   "kind": "term",
+   "front": "External analysis",
+   "back": "what is happening outside the company: PEST, competitors, customers."
+  },
+  {
+   "id": "d3e4c6a7fe",
+   "cls": "business",
+   "note": "Marketing 01 - Marketing Management Framework",
+   "kind": "term",
+   "front": "PEST analysis",
+   "back": "scanning the environment for **P**olitical, **E**conomic, **S**ocial and **T**echnological factors, then asking \"so what?\" for each."
+  },
+  {
+   "id": "8efbd3d914",
+   "cls": "business",
+   "note": "Marketing 01 - Marketing Management Framework",
+   "kind": "term",
+   "front": "Competitive analysis",
+   "back": "who the direct and indirect competitors are, what they do well or badly, and how they might react to our move."
+  },
+  {
+   "id": "51e2292c87",
+   "cls": "business",
+   "note": "Marketing 01 - Marketing Management Framework",
+   "kind": "term",
+   "front": "Consumer analysis",
+   "back": "describing the customer with **who / what / when / where / how**."
+  },
+  {
+   "id": "39cc8bdf6c",
+   "cls": "business",
+   "note": "Marketing 01 - Marketing Management Framework",
+   "kind": "term",
+   "front": "Market segmentation",
+   "back": "splitting people into groups with similar traits (age, income, education, lifestyle…) so you can serve each group better."
+  },
+  {
+   "id": "5fbd4327f7",
+   "cls": "business",
+   "note": "Marketing 01 - Marketing Management Framework",
+   "kind": "term",
+   "front": "Target market",
+   "back": "the one group you choose to focus on; it must fit both the outside world and the company's abilities."
+  },
+  {
+   "id": "8c583f7146",
+   "cls": "business",
+   "note": "Marketing 01 - Marketing Management Framework",
+   "kind": "term",
+   "front": "Value proposition",
+   "back": "why this target customer should choose your offering over the alternatives."
+  },
+  {
+   "id": "99639b174a",
+   "cls": "business",
+   "note": "Marketing 01 - Marketing Management Framework",
+   "kind": "term",
+   "front": "4 Ps (marketing mix)",
+   "back": "**Product**, **Price**, **Place** (distribution) and **Promotion** decisions."
+  },
+  {
+   "id": "43c5be5b84",
+   "cls": "business",
+   "note": "Marketing 01 - Marketing Management Framework",
+   "kind": "term",
+   "front": "Financial feasibility",
+   "back": "showing with marketing math that the plan earns more than it costs."
+  },
+  {
+   "id": "a27a8746ab",
+   "cls": "business",
+   "note": "Marketing 01 - Marketing Management Framework",
+   "kind": "term",
+   "front": "Fit & integration",
+   "back": "checking that the plan meets the challenge, matches the analysis, and that all 4 Ps support each other."
+  },
+  {
+   "id": "ff88214967",
+   "cls": "business",
+   "note": "Marketing 01 - Marketing Management Framework",
+   "kind": "question",
+   "front": "In one sentence, what is marketing, and why is the goal a *long-term* customer?",
+   "back": ""
+  },
+  {
+   "id": "469be7922d",
+   "cls": "business",
+   "note": "Marketing 01 - Marketing Management Framework",
+   "kind": "question",
+   "front": "List the six steps of the Marketing Management Framework in order.",
+   "back": ""
+  },
+  {
+   "id": "6aedbcfd4a",
+   "cls": "business",
+   "note": "Marketing 01 - Marketing Management Framework",
+   "kind": "question",
+   "front": "Why do you define the marketing challenge before anything else?",
+   "back": ""
+  },
+  {
+   "id": "416afafbfc",
+   "cls": "business",
+   "note": "Marketing 01 - Marketing Management Framework",
+   "kind": "question",
+   "front": "What does each letter of PEST stand for, and why must every point end with \"so what\"?",
+   "back": ""
+  },
+  {
+   "id": "798c0a63d4",
+   "cls": "business",
+   "note": "Marketing 01 - Marketing Management Framework",
+   "kind": "question",
+   "front": "Give the five consumer-analysis questions.",
+   "back": ""
+  },
+  {
+   "id": "bdb28f1f6e",
+   "cls": "business",
+   "note": "Marketing 01 - Marketing Management Framework",
+   "kind": "question",
+   "front": "What two things must a good target market fit with?",
+   "back": ""
+  },
+  {
+   "id": "cd1002d606",
+   "cls": "business",
+   "note": "Marketing 01 - Marketing Management Framework",
+   "kind": "question",
+   "front": "Name the 4 Ps and one decision you make for each.",
+   "back": ""
+  },
+  {
+   "id": "3672ffcad5",
+   "cls": "business",
+   "note": "Marketing 02 - Marketing Math",
+   "kind": "term",
+   "front": "Variable cost (VC)",
+   "back": "a cost that rises with every unit sold (materials, packaging, sales commission). For a service: e.g. supplies per visit."
+  },
+  {
+   "id": "b8fa26a262",
+   "cls": "business",
+   "note": "Marketing 02 - Marketing Math",
+   "kind": "term",
+   "front": "Fixed cost (FC)",
+   "back": "a cost that stays the same whatever the volume (rent, salaries, advertising budget)."
+  },
+  {
+   "id": "77e6324c1b",
+   "cls": "business",
+   "note": "Marketing 02 - Marketing Math",
+   "kind": "term",
+   "front": "Investment",
+   "back": "a one-time cost for an asset (equipment, a new store); on the balance sheet, expensed through depreciation over its life."
+  },
+  {
+   "id": "5bc5f0f8bd",
+   "cls": "business",
+   "note": "Marketing 02 - Marketing Math",
+   "kind": "term",
+   "front": "Unit contribution (UC)",
+   "back": "what each unit sold leaves over to pay fixed costs, then profit. UC = SP − VC."
+  },
+  {
+   "id": "c2921fc126",
+   "cls": "business",
+   "note": "Marketing 02 - Marketing Math",
+   "kind": "term",
+   "front": "Total contribution",
+   "back": "UC × units sold; the money available to cover fixed costs (like gross profit)."
+  },
+  {
+   "id": "5e82cbae49",
+   "cls": "business",
+   "note": "Marketing 02 - Marketing Math",
+   "kind": "term",
+   "front": "Breakeven (BE)",
+   "back": "the volume where profit is exactly **zero**. BE = FC ÷ UC."
+  },
+  {
+   "id": "d710942c8a",
+   "cls": "business",
+   "note": "Marketing 02 - Marketing Math",
+   "kind": "term",
+   "front": "Profit target",
+   "back": "extra profit wanted beyond covering fixed costs. Units needed = (FC + target) ÷ UC."
+  },
+  {
+   "id": "bf24d919d3",
+   "cls": "business",
+   "note": "Marketing 02 - Marketing Math",
+   "kind": "term",
+   "front": "Market share needed",
+   "back": "breakeven units ÷ total market size; tests if breakeven is realistic."
+  },
+  {
+   "id": "207284efcb",
+   "cls": "business",
+   "note": "Marketing 02 - Marketing Math",
+   "kind": "term",
+   "front": "Sensitivity analysis",
+   "back": "changing one input (price, VC, FC, sales mix, profit target) to see which one moves profit the most."
+  },
+  {
+   "id": "02dd380013",
+   "cls": "business",
+   "note": "Marketing 02 - Marketing Math",
+   "kind": "term",
+   "front": "Margin",
+   "back": "the % of the **selling price** the seller keeps. Use it when you're given the selling price."
+  },
+  {
+   "id": "132fa48743",
+   "cls": "business",
+   "note": "Marketing 02 - Marketing Math",
+   "kind": "term",
+   "front": "Markup",
+   "back": "the % added on top of **cost** to get the selling price. Use it when you're given the cost."
+  },
+  {
+   "id": "8b245be50b",
+   "cls": "business",
+   "note": "Marketing 02 - Marketing Math",
+   "kind": "term",
+   "front": "Weighted average unit contribution (WAUC)",
+   "back": "the average UC across several products, weighted by each one's share of sales."
+  },
+  {
+   "id": "8884fbf0f3",
+   "cls": "business",
+   "note": "Marketing 02 - Marketing Math",
+   "kind": "term",
+   "front": "Lifetime value (LTV)",
+   "back": "the revenue (or contribution) one customer brings in over the whole time they stay a customer."
+  },
+  {
+   "id": "a3e760ff0d",
+   "cls": "business",
+   "note": "Marketing 02 - Marketing Math",
+   "kind": "question",
+   "front": "Classify these costs: packaging per unit, store rent, a new oven, a 5% sales commission.",
+   "back": ""
+  },
+  {
+   "id": "327319411d",
+   "cls": "business",
+   "note": "Marketing 02 - Marketing Math",
+   "kind": "question",
+   "front": "Write the formulas for unit contribution, breakeven units and units needed for a profit target.",
+   "back": ""
+  },
+  {
+   "id": "e5015b74b9",
+   "cls": "business",
+   "note": "Marketing 02 - Marketing Math",
+   "kind": "question",
+   "front": "Why is breakeven only a \"ballpark\" number, and what should you compare it to?",
+   "back": ""
+  },
+  {
+   "id": "f4fa981bf4",
+   "cls": "business",
+   "note": "Marketing 02 - Marketing Math",
+   "kind": "question",
+   "front": "A product sells for $25 with variable costs of $15 and fixed costs of $40,000. What is the breakeven volume?",
+   "back": ""
+  },
+  {
+   "id": "7de0110883",
+   "cls": "business",
+   "note": "Marketing 02 - Marketing Math",
+   "kind": "question",
+   "front": "Convert a 30% margin into a markup, and a 50% markup into a margin.",
+   "back": ""
+  },
+  {
+   "id": "cc7cd03cd6",
+   "cls": "business",
+   "note": "Marketing 02 - Marketing Math",
+   "kind": "question",
+   "front": "Why do you need a weighted average unit contribution when a company sells several products?",
+   "back": ""
+  },
+  {
+   "id": "6ae606eb7b",
+   "cls": "business",
+   "note": "Marketing 02 - Marketing Math",
+   "kind": "question",
+   "front": "Give the lifetime value formula, and say when you'd use UC instead of selling price.",
+   "back": ""
+  },
+  {
+   "id": "aac6a57ca8",
+   "cls": "business",
+   "note": "Marketing 03 - Product and Distribution Strategy",
+   "kind": "term",
+   "front": "Core benefit",
+   "back": "what the customer really buys (for Omega: \"no more scooping or smell\"), not the plastic box itself."
+  },
+  {
+   "id": "320c8144be",
+   "cls": "business",
+   "note": "Marketing 03 - Product and Distribution Strategy",
+   "kind": "term",
+   "front": "Actual product",
+   "back": "the features, design, quality, brand name and packaging."
+  },
+  {
+   "id": "b4c9565292",
+   "cls": "business",
+   "note": "Marketing 03 - Product and Distribution Strategy",
+   "kind": "term",
+   "front": "Augmented product",
+   "back": "extras around it: warranty, delivery, support, in-store demos."
+  },
+  {
+   "id": "03d755ac6d",
+   "cls": "business",
+   "note": "Marketing 03 - Product and Distribution Strategy",
+   "kind": "term",
+   "front": "Product line / product mix",
+   "back": "related products a company sells (sizes, colours, models) / all its lines together."
+  },
+  {
+   "id": "d8da0bb084",
+   "cls": "business",
+   "note": "Marketing 03 - Product and Distribution Strategy",
+   "kind": "term",
+   "front": "Product life cycle (PLC)",
+   "back": "introduction → growth → maturity → decline; the right strategy changes in each stage."
+  },
+  {
+   "id": "b87970ffd9",
+   "cls": "business",
+   "note": "Marketing 03 - Product and Distribution Strategy",
+   "kind": "term",
+   "front": "Distribution channel",
+   "back": "the path a product takes from maker to final buyer."
+  },
+  {
+   "id": "1af1b74ad0",
+   "cls": "business",
+   "note": "Marketing 03 - Product and Distribution Strategy",
+   "kind": "term",
+   "front": "Direct channel",
+   "back": "maker sells straight to the customer (own website, own store)."
+  },
+  {
+   "id": "f0664b31ed",
+   "cls": "business",
+   "note": "Marketing 03 - Product and Distribution Strategy",
+   "kind": "term",
+   "front": "Indirect channel",
+   "back": "one or more **intermediaries** in between (distributor/wholesaler, retailer)."
+  },
+  {
+   "id": "48be0bfd4c",
+   "cls": "business",
+   "note": "Marketing 03 - Product and Distribution Strategy",
+   "kind": "term",
+   "front": "Manufacturer's representative (rep)",
+   "back": "an independent salesperson who sells several makers' products to distributors and stores for a **commission**; never owns the goods."
+  },
+  {
+   "id": "301bd4769b",
+   "cls": "business",
+   "note": "Marketing 03 - Product and Distribution Strategy",
+   "kind": "term",
+   "front": "Distributor / wholesaler",
+   "back": "buys in bulk from the maker and resells to stores, adding a markup."
+  },
+  {
+   "id": "09e3ad404a",
+   "cls": "business",
+   "note": "Marketing 03 - Product and Distribution Strategy",
+   "kind": "term",
+   "front": "Intensive / selective / exclusive distribution",
+   "back": "sell in as many outlets as possible / in chosen outlets / in only one or a few outlets."
+  },
+  {
+   "id": "f6d2af714d",
+   "cls": "business",
+   "note": "Marketing 03 - Product and Distribution Strategy",
+   "kind": "term",
+   "front": "Channel conflict",
+   "back": "when two of a maker's channels compete with or undercut each other (e.g. Walmart selling for half the pet store price)."
+  },
+  {
+   "id": "742b7c8ef8",
+   "cls": "business",
+   "note": "Marketing 03 - Product and Distribution Strategy",
+   "kind": "term",
+   "front": "Push strategy",
+   "back": "promote to the **channel** (trade ads, rep incentives) so they push the product to customers."
+  },
+  {
+   "id": "ab1fd2523d",
+   "cls": "business",
+   "note": "Marketing 03 - Product and Distribution Strategy",
+   "kind": "term",
+   "front": "Pull strategy",
+   "back": "promote to the **end customer** (TV, social media) so they ask stores for it."
+  },
+  {
+   "id": "b71f7dba12",
+   "cls": "business",
+   "note": "Marketing 03 - Product and Distribution Strategy",
+   "kind": "term",
+   "front": "Dimensional weight",
+   "back": "shipping charged on the **space** a package takes, not just its weight."
+  },
+  {
+   "id": "5d040a356f",
+   "cls": "business",
+   "note": "Marketing 03 - Product and Distribution Strategy",
+   "kind": "question",
+   "front": "Name the three levels of a product and give an example of each for a product you own.",
+   "back": ""
+  },
+  {
+   "id": "cedef42c0d",
+   "cls": "business",
+   "note": "Marketing 03 - Product and Distribution Strategy",
+   "kind": "question",
+   "front": "What is the difference between a direct and an indirect channel? Give one advantage of each.",
+   "back": ""
+  },
+  {
+   "id": "bf41b4cbb5",
+   "cls": "business",
+   "note": "Marketing 03 - Product and Distribution Strategy",
+   "kind": "question",
+   "front": "What does a manufacturer's representative do, and how is it paid?",
+   "back": ""
+  },
+  {
+   "id": "9e7d3e588b",
+   "cls": "business",
+   "note": "Marketing 03 - Product and Distribution Strategy",
+   "kind": "question",
+   "front": "When would a company choose selective instead of intensive distribution?",
+   "back": ""
+  },
+  {
+   "id": "71d736ea37",
+   "cls": "business",
+   "note": "Marketing 03 - Product and Distribution Strategy",
+   "kind": "question",
+   "front": "A maker sells at $20; the distributor adds 40% and the store adds 100%. What does the customer pay?",
+   "back": ""
+  },
+  {
+   "id": "13d4b3b2e7",
+   "cls": "business",
+   "note": "Marketing 03 - Product and Distribution Strategy",
+   "kind": "question",
+   "front": "What is channel conflict, and how can a company avoid it?",
+   "back": ""
+  },
+  {
+   "id": "47b95c4bc0",
+   "cls": "business",
+   "note": "Marketing 03 - Product and Distribution Strategy",
+   "kind": "question",
+   "front": "Explain push vs pull strategy, and say which suits a small company with a small budget.",
+   "back": ""
+  },
+  {
+   "id": "376572717e",
+   "cls": "business",
+   "note": "Marketing Case Analysis Guide",
+   "kind": "question",
+   "front": "List the six framework steps in order. Why does the plan come after the analysis?",
+   "back": ""
+  },
+  {
+   "id": "62fd5be7dc",
+   "cls": "business",
+   "note": "Marketing Case Analysis Guide",
+   "kind": "question",
+   "front": "What 4 things does a good marketing challenge include?",
+   "back": ""
+  },
+  {
+   "id": "3c2b6888d2",
+   "cls": "business",
+   "note": "Marketing Case Analysis Guide",
+   "kind": "question",
+   "front": "What does \"so what\" mean, and why does every analysis row need one?",
+   "back": ""
+  },
+  {
+   "id": "1490e92c34",
+   "cls": "business",
+   "note": "Marketing Case Analysis Guide",
+   "kind": "question",
+   "front": "What 4 factors should you use to set a price?",
+   "back": ""
+  },
+  {
+   "id": "392abbc3fd",
+   "cls": "business",
+   "note": "Marketing Case Analysis Guide",
+   "kind": "question",
+   "front": "Which three calculations prove a plan is financially feasible?",
+   "back": ""
+  },
+  {
+   "id": "b0719b04e7",
+   "cls": "business",
+   "note": "Marketing Case Analysis Guide",
+   "kind": "question",
+   "front": "What are the three fit & integration questions?",
    "back": ""
   },
   {
